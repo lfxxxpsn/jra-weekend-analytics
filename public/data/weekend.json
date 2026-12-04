@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schemaVersion": 1,
-    "fetchedAt": "2026-12-04T06:50:23.404Z",
+    "fetchedAt": "2026-12-04T13:39:10.948Z",
     "historyStart": "2016-12-03",
     "historyEnd": "2026-12-03",
     "status": "fresh",
@@ -142,165 +142,9 @@
           ],
           "runners": [
             {
-              "id": "7833632d662c0fda878b",
-              "number": null,
-              "frame": null,
-              "name": "イヴリーン",
-              "sexAge": "牝2",
-              "jockey": "佐々木 大輔",
-              "assignedWeight": 55,
-              "bodyWeight": null,
-              "bodyWeightChange": null,
-              "scratched": false,
-              "features": [
-                {
-                  "featureId": "lastStartWon",
-                  "label": "前走勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartWon",
-                    "label": "前走勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "lastStartTop3",
-                  "label": "前走前三名",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartTop3",
-                    "label": "前走前三名",
-                    "starts": 7,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 0.35433884297520657,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "bodyWeight500Plus",
-                  "label": "馬體重 500 公斤以上",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "bodyWeight500Plus",
-                    "label": "馬體重 500 公斤以上",
-                    "starts": 2,
-                    "wins": 1,
-                    "rate": 0.5,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": 42.70833333333333,
-                    "confidenceLow": 0.09452865480086611,
-                    "confidenceHigh": 0.905471345199134,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameDistance",
-                  "label": "曾勝出相同距離",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameDistance",
-                    "label": "曾勝出相同距離",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameVenue",
-                  "label": "曾在相同競馬場勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameVenue",
-                    "label": "曾在相同競馬場勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameSurface",
-                  "label": "曾在相同跑道勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameSurface",
-                    "label": "曾在相同跑道勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameOrHigherClass",
-                  "label": "曾在同級或更高級別勝利",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameOrHigherClass",
-                    "label": "曾在同級或更高級別勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                }
-              ],
-              "score": 0,
-              "rank": 1
-            },
-            {
               "id": "0cbc986ecd9b5431874f",
-              "number": null,
-              "frame": null,
+              "number": 1,
+              "frame": 1,
               "name": "クリコキアナ",
               "sexAge": "牝2",
               "jockey": "森田 誠也",
@@ -454,165 +298,9 @@
               "rank": 1
             },
             {
-              "id": "ac54e9962d9bec83fa25",
-              "number": null,
-              "frame": null,
-              "name": "シャローフォレスト",
-              "sexAge": "牝2",
-              "jockey": "斎藤 新",
-              "assignedWeight": 55,
-              "bodyWeight": null,
-              "bodyWeightChange": null,
-              "scratched": false,
-              "features": [
-                {
-                  "featureId": "lastStartWon",
-                  "label": "前走勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartWon",
-                    "label": "前走勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "lastStartTop3",
-                  "label": "前走前三名",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartTop3",
-                    "label": "前走前三名",
-                    "starts": 7,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 0.35433884297520657,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "bodyWeight500Plus",
-                  "label": "馬體重 500 公斤以上",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "bodyWeight500Plus",
-                    "label": "馬體重 500 公斤以上",
-                    "starts": 2,
-                    "wins": 1,
-                    "rate": 0.5,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": 42.70833333333333,
-                    "confidenceLow": 0.09452865480086611,
-                    "confidenceHigh": 0.905471345199134,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameDistance",
-                  "label": "曾勝出相同距離",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameDistance",
-                    "label": "曾勝出相同距離",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameVenue",
-                  "label": "曾在相同競馬場勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameVenue",
-                    "label": "曾在相同競馬場勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameSurface",
-                  "label": "曾在相同跑道勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameSurface",
-                    "label": "曾在相同跑道勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameOrHigherClass",
-                  "label": "曾在同級或更高級別勝利",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameOrHigherClass",
-                    "label": "曾在同級或更高級別勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                }
-              ],
-              "score": 0,
-              "rank": 1
-            },
-            {
               "id": "38e28b9b89b0ffa6ed66",
-              "number": null,
-              "frame": null,
+              "number": 2,
+              "frame": 2,
               "name": "ジューンエアロ",
               "sexAge": "牝2",
               "jockey": "富田 暁",
@@ -766,321 +454,9 @@
               "rank": 1
             },
             {
-              "id": "a51f57b069f5cffa190a",
-              "number": null,
-              "frame": null,
-              "name": "スカイランデヴー",
-              "sexAge": "牝2",
-              "jockey": "原 優介",
-              "assignedWeight": 55,
-              "bodyWeight": null,
-              "bodyWeightChange": null,
-              "scratched": false,
-              "features": [
-                {
-                  "featureId": "lastStartWon",
-                  "label": "前走勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartWon",
-                    "label": "前走勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "lastStartTop3",
-                  "label": "前走前三名",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartTop3",
-                    "label": "前走前三名",
-                    "starts": 7,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 0.35433884297520657,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "bodyWeight500Plus",
-                  "label": "馬體重 500 公斤以上",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "bodyWeight500Plus",
-                    "label": "馬體重 500 公斤以上",
-                    "starts": 2,
-                    "wins": 1,
-                    "rate": 0.5,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": 42.70833333333333,
-                    "confidenceLow": 0.09452865480086611,
-                    "confidenceHigh": 0.905471345199134,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameDistance",
-                  "label": "曾勝出相同距離",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameDistance",
-                    "label": "曾勝出相同距離",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameVenue",
-                  "label": "曾在相同競馬場勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameVenue",
-                    "label": "曾在相同競馬場勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameSurface",
-                  "label": "曾在相同跑道勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameSurface",
-                    "label": "曾在相同跑道勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameOrHigherClass",
-                  "label": "曾在同級或更高級別勝利",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameOrHigherClass",
-                    "label": "曾在同級或更高級別勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                }
-              ],
-              "score": 0,
-              "rank": 1
-            },
-            {
-              "id": "51fcc11f6cb9fee62b2d",
-              "number": null,
-              "frame": null,
-              "name": "スターペスアサミ",
-              "sexAge": "牝2",
-              "jockey": "太宰 啓介",
-              "assignedWeight": 55,
-              "bodyWeight": null,
-              "bodyWeightChange": null,
-              "scratched": false,
-              "features": [
-                {
-                  "featureId": "lastStartWon",
-                  "label": "前走勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartWon",
-                    "label": "前走勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "lastStartTop3",
-                  "label": "前走前三名",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartTop3",
-                    "label": "前走前三名",
-                    "starts": 7,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 0.35433884297520657,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "bodyWeight500Plus",
-                  "label": "馬體重 500 公斤以上",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "bodyWeight500Plus",
-                    "label": "馬體重 500 公斤以上",
-                    "starts": 2,
-                    "wins": 1,
-                    "rate": 0.5,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": 42.70833333333333,
-                    "confidenceLow": 0.09452865480086611,
-                    "confidenceHigh": 0.905471345199134,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameDistance",
-                  "label": "曾勝出相同距離",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameDistance",
-                    "label": "曾勝出相同距離",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameVenue",
-                  "label": "曾在相同競馬場勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameVenue",
-                    "label": "曾在相同競馬場勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameSurface",
-                  "label": "曾在相同跑道勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameSurface",
-                    "label": "曾在相同跑道勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameOrHigherClass",
-                  "label": "曾在同級或更高級別勝利",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameOrHigherClass",
-                    "label": "曾在同級或更高級別勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                }
-              ],
-              "score": 0,
-              "rank": 1
-            },
-            {
               "id": "8dc7d7a38cb993c5acb9",
-              "number": null,
-              "frame": null,
+              "number": 3,
+              "frame": 2,
               "name": "テーオーローズ",
               "sexAge": "牝2",
               "jockey": "田口 貫太",
@@ -1234,9 +610,165 @@
               "rank": 1
             },
             {
+              "id": "7833632d662c0fda878b",
+              "number": 4,
+              "frame": 3,
+              "name": "イヴリーン",
+              "sexAge": "牝2",
+              "jockey": "佐々木 大輔",
+              "assignedWeight": 55,
+              "bodyWeight": null,
+              "bodyWeightChange": null,
+              "scratched": false,
+              "features": [
+                {
+                  "featureId": "lastStartWon",
+                  "label": "前走勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartWon",
+                    "label": "前走勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "lastStartTop3",
+                  "label": "前走前三名",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartTop3",
+                    "label": "前走前三名",
+                    "starts": 7,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 0.35433884297520657,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "bodyWeight500Plus",
+                  "label": "馬體重 500 公斤以上",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "bodyWeight500Plus",
+                    "label": "馬體重 500 公斤以上",
+                    "starts": 2,
+                    "wins": 1,
+                    "rate": 0.5,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": 42.70833333333333,
+                    "confidenceLow": 0.09452865480086611,
+                    "confidenceHigh": 0.905471345199134,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameDistance",
+                  "label": "曾勝出相同距離",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameDistance",
+                    "label": "曾勝出相同距離",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameVenue",
+                  "label": "曾在相同競馬場勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameVenue",
+                    "label": "曾在相同競馬場勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameSurface",
+                  "label": "曾在相同跑道勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameSurface",
+                    "label": "曾在相同跑道勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameOrHigherClass",
+                  "label": "曾在同級或更高級別勝利",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameOrHigherClass",
+                    "label": "曾在同級或更高級別勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                }
+              ],
+              "score": 0,
+              "rank": 1
+            },
+            {
               "id": "1e09ec1171c5217d328b",
-              "number": null,
-              "frame": null,
+              "number": 5,
+              "frame": 3,
               "name": "トモジャハナ",
               "sexAge": "牝2",
               "jockey": "古川 吉洋",
@@ -1390,165 +922,9 @@
               "rank": 1
             },
             {
-              "id": "ebd07ae8eb288aaf990a",
-              "number": null,
-              "frame": null,
-              "name": "バトルディーバ",
-              "sexAge": "牝2",
-              "jockey": "河原田 菜々",
-              "assignedWeight": 52,
-              "bodyWeight": null,
-              "bodyWeightChange": null,
-              "scratched": false,
-              "features": [
-                {
-                  "featureId": "lastStartWon",
-                  "label": "前走勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartWon",
-                    "label": "前走勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "lastStartTop3",
-                  "label": "前走前三名",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartTop3",
-                    "label": "前走前三名",
-                    "starts": 7,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 0.35433884297520657,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "bodyWeight500Plus",
-                  "label": "馬體重 500 公斤以上",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "bodyWeight500Plus",
-                    "label": "馬體重 500 公斤以上",
-                    "starts": 2,
-                    "wins": 1,
-                    "rate": 0.5,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": 42.70833333333333,
-                    "confidenceLow": 0.09452865480086611,
-                    "confidenceHigh": 0.905471345199134,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameDistance",
-                  "label": "曾勝出相同距離",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameDistance",
-                    "label": "曾勝出相同距離",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameVenue",
-                  "label": "曾在相同競馬場勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameVenue",
-                    "label": "曾在相同競馬場勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameSurface",
-                  "label": "曾在相同跑道勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameSurface",
-                    "label": "曾在相同跑道勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameOrHigherClass",
-                  "label": "曾在同級或更高級別勝利",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameOrHigherClass",
-                    "label": "曾在同級或更高級別勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                }
-              ],
-              "score": 0,
-              "rank": 1
-            },
-            {
               "id": "342242c5d19b96d97348",
-              "number": null,
-              "frame": null,
+              "number": 6,
+              "frame": 4,
               "name": "パルフェクシオン",
               "sexAge": "牝2",
               "jockey": "小崎 綾也",
@@ -1702,168 +1078,12 @@
               "rank": 1
             },
             {
-              "id": "f1fa3d8770e2deaf4c0a",
-              "number": null,
-              "frame": null,
-              "name": "プレシャスローズ",
+              "id": "a51f57b069f5cffa190a",
+              "number": 7,
+              "frame": 4,
+              "name": "スカイランデヴー",
               "sexAge": "牝2",
-              "jockey": "石田 拓郎",
-              "assignedWeight": 53,
-              "bodyWeight": null,
-              "bodyWeightChange": null,
-              "scratched": false,
-              "features": [
-                {
-                  "featureId": "lastStartWon",
-                  "label": "前走勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartWon",
-                    "label": "前走勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "lastStartTop3",
-                  "label": "前走前三名",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartTop3",
-                    "label": "前走前三名",
-                    "starts": 7,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 0.35433884297520657,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "bodyWeight500Plus",
-                  "label": "馬體重 500 公斤以上",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "bodyWeight500Plus",
-                    "label": "馬體重 500 公斤以上",
-                    "starts": 2,
-                    "wins": 1,
-                    "rate": 0.5,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": 42.70833333333333,
-                    "confidenceLow": 0.09452865480086611,
-                    "confidenceHigh": 0.905471345199134,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameDistance",
-                  "label": "曾勝出相同距離",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameDistance",
-                    "label": "曾勝出相同距離",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameVenue",
-                  "label": "曾在相同競馬場勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameVenue",
-                    "label": "曾在相同競馬場勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameSurface",
-                  "label": "曾在相同跑道勝利",
-                  "value": false,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameSurface",
-                    "label": "曾在相同跑道勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameOrHigherClass",
-                  "label": "曾在同級或更高級別勝利",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameOrHigherClass",
-                    "label": "曾在同級或更高級別勝利",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 96,
-                    "baselineWins": 7,
-                    "baselineRate": 0.07291666666666667,
-                    "liftPercentagePoints": -7.291666666666667,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                }
-              ],
-              "score": 0,
-              "rank": 1
-            },
-            {
-              "id": "6fa55bc0abc5f2ba5988",
-              "number": null,
-              "frame": null,
-              "name": "ヘスティア",
-              "sexAge": "牝2",
-              "jockey": "鮫島 克駿",
+              "jockey": "原 優介",
               "assignedWeight": 55,
               "bodyWeight": null,
               "bodyWeightChange": null,
@@ -2015,8 +1235,8 @@
             },
             {
               "id": "c85604d3f1d811160528",
-              "number": null,
-              "frame": null,
+              "number": 8,
+              "frame": 5,
               "name": "ホワイトパンサー",
               "sexAge": "牝2",
               "jockey": "今村 聖奈",
@@ -2170,9 +1390,633 @@
               "rank": 1
             },
             {
+              "id": "6fa55bc0abc5f2ba5988",
+              "number": 9,
+              "frame": 5,
+              "name": "ヘスティア",
+              "sexAge": "牝2",
+              "jockey": "鮫島 克駿",
+              "assignedWeight": 55,
+              "bodyWeight": null,
+              "bodyWeightChange": null,
+              "scratched": false,
+              "features": [
+                {
+                  "featureId": "lastStartWon",
+                  "label": "前走勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartWon",
+                    "label": "前走勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "lastStartTop3",
+                  "label": "前走前三名",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartTop3",
+                    "label": "前走前三名",
+                    "starts": 7,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 0.35433884297520657,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "bodyWeight500Plus",
+                  "label": "馬體重 500 公斤以上",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "bodyWeight500Plus",
+                    "label": "馬體重 500 公斤以上",
+                    "starts": 2,
+                    "wins": 1,
+                    "rate": 0.5,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": 42.70833333333333,
+                    "confidenceLow": 0.09452865480086611,
+                    "confidenceHigh": 0.905471345199134,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameDistance",
+                  "label": "曾勝出相同距離",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameDistance",
+                    "label": "曾勝出相同距離",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameVenue",
+                  "label": "曾在相同競馬場勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameVenue",
+                    "label": "曾在相同競馬場勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameSurface",
+                  "label": "曾在相同跑道勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameSurface",
+                    "label": "曾在相同跑道勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameOrHigherClass",
+                  "label": "曾在同級或更高級別勝利",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameOrHigherClass",
+                    "label": "曾在同級或更高級別勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                }
+              ],
+              "score": 0,
+              "rank": 1
+            },
+            {
+              "id": "51fcc11f6cb9fee62b2d",
+              "number": 10,
+              "frame": 6,
+              "name": "スターペスアサミ",
+              "sexAge": "牝2",
+              "jockey": "太宰 啓介",
+              "assignedWeight": 55,
+              "bodyWeight": null,
+              "bodyWeightChange": null,
+              "scratched": false,
+              "features": [
+                {
+                  "featureId": "lastStartWon",
+                  "label": "前走勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartWon",
+                    "label": "前走勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "lastStartTop3",
+                  "label": "前走前三名",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartTop3",
+                    "label": "前走前三名",
+                    "starts": 7,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 0.35433884297520657,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "bodyWeight500Plus",
+                  "label": "馬體重 500 公斤以上",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "bodyWeight500Plus",
+                    "label": "馬體重 500 公斤以上",
+                    "starts": 2,
+                    "wins": 1,
+                    "rate": 0.5,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": 42.70833333333333,
+                    "confidenceLow": 0.09452865480086611,
+                    "confidenceHigh": 0.905471345199134,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameDistance",
+                  "label": "曾勝出相同距離",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameDistance",
+                    "label": "曾勝出相同距離",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameVenue",
+                  "label": "曾在相同競馬場勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameVenue",
+                    "label": "曾在相同競馬場勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameSurface",
+                  "label": "曾在相同跑道勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameSurface",
+                    "label": "曾在相同跑道勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameOrHigherClass",
+                  "label": "曾在同級或更高級別勝利",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameOrHigherClass",
+                    "label": "曾在同級或更高級別勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                }
+              ],
+              "score": 0,
+              "rank": 1
+            },
+            {
+              "id": "e681bb0e32b027b42a39",
+              "number": 11,
+              "frame": 6,
+              "name": "ライヴバーボン",
+              "sexAge": "牝2",
+              "jockey": "小林 美駒",
+              "assignedWeight": 53,
+              "bodyWeight": null,
+              "bodyWeightChange": null,
+              "scratched": false,
+              "features": [
+                {
+                  "featureId": "lastStartWon",
+                  "label": "前走勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartWon",
+                    "label": "前走勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "lastStartTop3",
+                  "label": "前走前三名",
+                  "value": true,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartTop3",
+                    "label": "前走前三名",
+                    "starts": 7,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 0.35433884297520657,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "bodyWeight500Plus",
+                  "label": "馬體重 500 公斤以上",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "bodyWeight500Plus",
+                    "label": "馬體重 500 公斤以上",
+                    "starts": 2,
+                    "wins": 1,
+                    "rate": 0.5,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": 42.70833333333333,
+                    "confidenceLow": 0.09452865480086611,
+                    "confidenceHigh": 0.905471345199134,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameDistance",
+                  "label": "曾勝出相同距離",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameDistance",
+                    "label": "曾勝出相同距離",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameVenue",
+                  "label": "曾在相同競馬場勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameVenue",
+                    "label": "曾在相同競馬場勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameSurface",
+                  "label": "曾在相同跑道勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameSurface",
+                    "label": "曾在相同跑道勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameOrHigherClass",
+                  "label": "曾在同級或更高級別勝利",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameOrHigherClass",
+                    "label": "曾在同級或更高級別勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                }
+              ],
+              "score": 0,
+              "rank": 1
+            },
+            {
+              "id": "ebd07ae8eb288aaf990a",
+              "number": 12,
+              "frame": 7,
+              "name": "バトルディーバ",
+              "sexAge": "牝2",
+              "jockey": "河原田 菜々",
+              "assignedWeight": 52,
+              "bodyWeight": null,
+              "bodyWeightChange": null,
+              "scratched": false,
+              "features": [
+                {
+                  "featureId": "lastStartWon",
+                  "label": "前走勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartWon",
+                    "label": "前走勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "lastStartTop3",
+                  "label": "前走前三名",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartTop3",
+                    "label": "前走前三名",
+                    "starts": 7,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 0.35433884297520657,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "bodyWeight500Plus",
+                  "label": "馬體重 500 公斤以上",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "bodyWeight500Plus",
+                    "label": "馬體重 500 公斤以上",
+                    "starts": 2,
+                    "wins": 1,
+                    "rate": 0.5,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": 42.70833333333333,
+                    "confidenceLow": 0.09452865480086611,
+                    "confidenceHigh": 0.905471345199134,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameDistance",
+                  "label": "曾勝出相同距離",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameDistance",
+                    "label": "曾勝出相同距離",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameVenue",
+                  "label": "曾在相同競馬場勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameVenue",
+                    "label": "曾在相同競馬場勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameSurface",
+                  "label": "曾在相同跑道勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameSurface",
+                    "label": "曾在相同跑道勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameOrHigherClass",
+                  "label": "曾在同級或更高級別勝利",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameOrHigherClass",
+                    "label": "曾在同級或更高級別勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                }
+              ],
+              "score": 0,
+              "rank": 1
+            },
+            {
               "id": "08479c232deb5418368f",
-              "number": null,
-              "frame": null,
+              "number": 13,
+              "frame": 7,
               "name": "マヒナリヴァー",
               "sexAge": "牝2",
               "jockey": "荻野 琢真",
@@ -2326,12 +2170,12 @@
               "rank": 1
             },
             {
-              "id": "e681bb0e32b027b42a39",
-              "number": null,
-              "frame": null,
-              "name": "ライヴバーボン",
+              "id": "f1fa3d8770e2deaf4c0a",
+              "number": 14,
+              "frame": 8,
+              "name": "プレシャスローズ",
               "sexAge": "牝2",
-              "jockey": "小林 美駒",
+              "jockey": "石田 拓郎",
               "assignedWeight": 53,
               "bodyWeight": null,
               "bodyWeightChange": null,
@@ -2360,7 +2204,163 @@
                 {
                   "featureId": "lastStartTop3",
                   "label": "前走前三名",
-                  "value": true,
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartTop3",
+                    "label": "前走前三名",
+                    "starts": 7,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 0.35433884297520657,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "bodyWeight500Plus",
+                  "label": "馬體重 500 公斤以上",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "bodyWeight500Plus",
+                    "label": "馬體重 500 公斤以上",
+                    "starts": 2,
+                    "wins": 1,
+                    "rate": 0.5,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": 42.70833333333333,
+                    "confidenceLow": 0.09452865480086611,
+                    "confidenceHigh": 0.905471345199134,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameDistance",
+                  "label": "曾勝出相同距離",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameDistance",
+                    "label": "曾勝出相同距離",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameVenue",
+                  "label": "曾在相同競馬場勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameVenue",
+                    "label": "曾在相同競馬場勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameSurface",
+                  "label": "曾在相同跑道勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameSurface",
+                    "label": "曾在相同跑道勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameOrHigherClass",
+                  "label": "曾在同級或更高級別勝利",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameOrHigherClass",
+                    "label": "曾在同級或更高級別勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                }
+              ],
+              "score": 0,
+              "rank": 1
+            },
+            {
+              "id": "ac54e9962d9bec83fa25",
+              "number": 15,
+              "frame": 8,
+              "name": "シャローフォレスト",
+              "sexAge": "牝2",
+              "jockey": "斎藤 新",
+              "assignedWeight": 55,
+              "bodyWeight": null,
+              "bodyWeightChange": null,
+              "scratched": false,
+              "features": [
+                {
+                  "featureId": "lastStartWon",
+                  "label": "前走勝利",
+                  "value": false,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartWon",
+                    "label": "前走勝利",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 96,
+                    "baselineWins": 7,
+                    "baselineRate": 0.07291666666666667,
+                    "liftPercentagePoints": -7.291666666666667,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "lastStartTop3",
+                  "label": "前走前三名",
+                  "value": false,
                   "contribution": 0,
                   "stat": {
                     "featureId": "lastStartTop3",
@@ -139939,7 +139939,7 @@
             "weightRule": "馬齢"
           },
           "conditionKey": "阪神|flat|turf|1600|右 外|maiden-new|2歳|open|馬齢",
-          "runnerCount": 12,
+          "runnerCount": 11,
           "bodyWeightStatus": "pending",
           "sampleStarts": 774,
           "sampleRaces": 63,
@@ -140522,162 +140522,6 @@
               "sexAge": "牡2",
               "jockey": "田口 貫太",
               "assignedWeight": 56,
-              "bodyWeight": null,
-              "bodyWeightChange": null,
-              "scratched": false,
-              "features": [
-                {
-                  "featureId": "lastStartWon",
-                  "label": "前走勝利",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartWon",
-                    "label": "前走勝利",
-                    "starts": 2,
-                    "wins": 2,
-                    "rate": 1,
-                    "baselineStarts": 774,
-                    "baselineWins": 63,
-                    "baselineRate": 0.08139534883720931,
-                    "liftPercentagePoints": 91.86046511627907,
-                    "confidenceLow": 0.3423719528896193,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "lastStartTop3",
-                  "label": "前走前三名",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "lastStartTop3",
-                    "label": "前走前三名",
-                    "starts": 6,
-                    "wins": 2,
-                    "rate": 0.3333333333333333,
-                    "baselineStarts": 774,
-                    "baselineWins": 63,
-                    "baselineRate": 0.08139534883720931,
-                    "liftPercentagePoints": 25.1937984496124,
-                    "confidenceLow": 0.09676933255921684,
-                    "confidenceHigh": 0.7000116786584712,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "bodyWeight500Plus",
-                  "label": "馬體重 500 公斤以上",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "bodyWeight500Plus",
-                    "label": "馬體重 500 公斤以上",
-                    "starts": 0,
-                    "wins": 0,
-                    "rate": 0,
-                    "baselineStarts": 774,
-                    "baselineWins": 63,
-                    "baselineRate": 0.08139534883720931,
-                    "liftPercentagePoints": -8.13953488372093,
-                    "confidenceLow": 0,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameDistance",
-                  "label": "曾勝出相同距離",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameDistance",
-                    "label": "曾勝出相同距離",
-                    "starts": 2,
-                    "wins": 2,
-                    "rate": 1,
-                    "baselineStarts": 774,
-                    "baselineWins": 63,
-                    "baselineRate": 0.08139534883720931,
-                    "liftPercentagePoints": 91.86046511627907,
-                    "confidenceLow": 0.3423719528896193,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameVenue",
-                  "label": "曾在相同競馬場勝利",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameVenue",
-                    "label": "曾在相同競馬場勝利",
-                    "starts": 2,
-                    "wins": 2,
-                    "rate": 1,
-                    "baselineStarts": 774,
-                    "baselineWins": 63,
-                    "baselineRate": 0.08139534883720931,
-                    "liftPercentagePoints": 91.86046511627907,
-                    "confidenceLow": 0.3423719528896193,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameSurface",
-                  "label": "曾在相同跑道勝利",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameSurface",
-                    "label": "曾在相同跑道勝利",
-                    "starts": 2,
-                    "wins": 2,
-                    "rate": 1,
-                    "baselineStarts": 774,
-                    "baselineWins": 63,
-                    "baselineRate": 0.08139534883720931,
-                    "liftPercentagePoints": 91.86046511627907,
-                    "confidenceLow": 0.3423719528896193,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                },
-                {
-                  "featureId": "wonSameOrHigherClass",
-                  "label": "曾在同級或更高級別勝利",
-                  "value": null,
-                  "contribution": 0,
-                  "stat": {
-                    "featureId": "wonSameOrHigherClass",
-                    "label": "曾在同級或更高級別勝利",
-                    "starts": 2,
-                    "wins": 2,
-                    "rate": 1,
-                    "baselineStarts": 774,
-                    "baselineWins": 63,
-                    "baselineRate": 0.08139534883720931,
-                    "liftPercentagePoints": 91.86046511627907,
-                    "confidenceLow": 0.3423719528896193,
-                    "confidenceHigh": 1,
-                    "classification": "insufficient"
-                  }
-                }
-              ],
-              "score": 0,
-              "rank": 1
-            },
-            {
-              "id": "f7aee9d65e7ae1d843b3",
-              "number": null,
-              "frame": null,
-              "name": "ネオカロン",
-              "sexAge": "牝2",
-              "jockey": "西村 淳也",
-              "assignedWeight": 55,
               "bodyWeight": null,
               "bodyWeightChange": null,
               "scratched": false,
@@ -141917,6 +141761,162 @@
               ],
               "score": 0,
               "rank": 1
+            },
+            {
+              "id": "f7aee9d65e7ae1d843b3",
+              "number": null,
+              "frame": null,
+              "name": "ネオカロン",
+              "sexAge": "牝2",
+              "jockey": "西村 淳也",
+              "assignedWeight": 55,
+              "bodyWeight": null,
+              "bodyWeightChange": null,
+              "scratched": true,
+              "features": [
+                {
+                  "featureId": "lastStartWon",
+                  "label": "前走勝利",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartWon",
+                    "label": "前走勝利",
+                    "starts": 2,
+                    "wins": 2,
+                    "rate": 1,
+                    "baselineStarts": 774,
+                    "baselineWins": 63,
+                    "baselineRate": 0.08139534883720931,
+                    "liftPercentagePoints": 91.86046511627907,
+                    "confidenceLow": 0.3423719528896193,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "lastStartTop3",
+                  "label": "前走前三名",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "lastStartTop3",
+                    "label": "前走前三名",
+                    "starts": 6,
+                    "wins": 2,
+                    "rate": 0.3333333333333333,
+                    "baselineStarts": 774,
+                    "baselineWins": 63,
+                    "baselineRate": 0.08139534883720931,
+                    "liftPercentagePoints": 25.1937984496124,
+                    "confidenceLow": 0.09676933255921684,
+                    "confidenceHigh": 0.7000116786584712,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "bodyWeight500Plus",
+                  "label": "馬體重 500 公斤以上",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "bodyWeight500Plus",
+                    "label": "馬體重 500 公斤以上",
+                    "starts": 0,
+                    "wins": 0,
+                    "rate": 0,
+                    "baselineStarts": 774,
+                    "baselineWins": 63,
+                    "baselineRate": 0.08139534883720931,
+                    "liftPercentagePoints": -8.13953488372093,
+                    "confidenceLow": 0,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameDistance",
+                  "label": "曾勝出相同距離",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameDistance",
+                    "label": "曾勝出相同距離",
+                    "starts": 2,
+                    "wins": 2,
+                    "rate": 1,
+                    "baselineStarts": 774,
+                    "baselineWins": 63,
+                    "baselineRate": 0.08139534883720931,
+                    "liftPercentagePoints": 91.86046511627907,
+                    "confidenceLow": 0.3423719528896193,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameVenue",
+                  "label": "曾在相同競馬場勝利",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameVenue",
+                    "label": "曾在相同競馬場勝利",
+                    "starts": 2,
+                    "wins": 2,
+                    "rate": 1,
+                    "baselineStarts": 774,
+                    "baselineWins": 63,
+                    "baselineRate": 0.08139534883720931,
+                    "liftPercentagePoints": 91.86046511627907,
+                    "confidenceLow": 0.3423719528896193,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameSurface",
+                  "label": "曾在相同跑道勝利",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameSurface",
+                    "label": "曾在相同跑道勝利",
+                    "starts": 2,
+                    "wins": 2,
+                    "rate": 1,
+                    "baselineStarts": 774,
+                    "baselineWins": 63,
+                    "baselineRate": 0.08139534883720931,
+                    "liftPercentagePoints": 91.86046511627907,
+                    "confidenceLow": 0.3423719528896193,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                },
+                {
+                  "featureId": "wonSameOrHigherClass",
+                  "label": "曾在同級或更高級別勝利",
+                  "value": null,
+                  "contribution": 0,
+                  "stat": {
+                    "featureId": "wonSameOrHigherClass",
+                    "label": "曾在同級或更高級別勝利",
+                    "starts": 2,
+                    "wins": 2,
+                    "rate": 1,
+                    "baselineStarts": 774,
+                    "baselineWins": 63,
+                    "baselineRate": 0.08139534883720931,
+                    "liftPercentagePoints": 91.86046511627907,
+                    "confidenceLow": 0.3423719528896193,
+                    "confidenceHigh": 1,
+                    "classification": "insufficient"
+                  }
+                }
+              ],
+              "score": 0,
+              "rank": null
             }
           ]
         },
