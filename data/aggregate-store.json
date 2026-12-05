@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T13:39:14.981Z",
+  "generatedAt": "2026-12-05T04:46:08.562Z",
   "buckets": [
     {
       "month": "2016-12",
@@ -585453,6 +585453,387 @@
           "wins": 0
         }
       }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中京|flat|dirt|1400|左|maiden|2歳|female-only|馬齢",
+      "raceCount": 1,
+      "totalStarts": 15,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 1,
+          "wins": 0
+        },
+        "bodyWeight500Plus": {
+          "starts": 1,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中京|flat|dirt|1800|左|class-1|3歳以上|open|定量",
+      "raceCount": 1,
+      "totalStarts": 14,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 2,
+          "wins": 0
+        },
+        "lastStartWon": {
+          "starts": 1,
+          "wins": 0
+        },
+        "bodyWeight500Plus": {
+          "starts": 4,
+          "wins": 0
+        },
+        "wonSameDistance": {
+          "starts": 1,
+          "wins": 0
+        },
+        "wonSameSurface": {
+          "starts": 1,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中京|flat|dirt|1400|左|class-1|3歳以上|open|定量",
+      "raceCount": 1,
+      "totalStarts": 16,
+      "totalWins": 1,
+      "features": {
+        "bodyWeight500Plus": {
+          "starts": 8,
+          "wins": 1
+        },
+        "lastStartTop3": {
+          "starts": 1,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中京|flat|turf|1600|左|maiden|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 12,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 3,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中京|flat|turf|2000|左|maiden|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 18,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 3,
+          "wins": 1
+        },
+        "bodyWeight500Plus": {
+          "starts": 3,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中京|flat|dirt|1900|左|class-1|3歳以上|open|定量",
+      "raceCount": 1,
+      "totalStarts": 14,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 2,
+          "wins": 0
+        },
+        "bodyWeight500Plus": {
+          "starts": 5,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中京|flat|dirt|1200|左|class-1|3歳以上|open|定量",
+      "raceCount": 1,
+      "totalStarts": 14,
+      "totalWins": 1,
+      "features": {
+        "bodyWeight500Plus": {
+          "starts": 4,
+          "wins": 0
+        },
+        "wonSameSurface": {
+          "starts": 1,
+          "wins": 0
+        },
+        "lastStartTop3": {
+          "starts": 1,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中京|flat|turf|2000|左|class-1|3歳以上|open|定量",
+      "raceCount": 1,
+      "totalStarts": 5,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 2,
+          "wins": 1
+        },
+        "bodyWeight500Plus": {
+          "starts": 1,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中山|flat|dirt|1200|右|maiden|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 13,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 1,
+          "wins": 1
+        },
+        "bodyWeight500Plus": {
+          "starts": 2,
+          "wins": 1
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中山|flat|dirt|1800|右|maiden|2歳|female-only|馬齢",
+      "raceCount": 1,
+      "totalStarts": 11,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 2,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中山|flat|turf|1600|右 外|maiden|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 16,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 2,
+          "wins": 1
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中山|flat|dirt|1800|右|maiden|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 11,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 1,
+          "wins": 0
+        },
+        "bodyWeight500Plus": {
+          "starts": 3,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中山|flat|turf|2000|右|maiden-new|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 10,
+      "totalWins": 1,
+      "features": {
+        "bodyWeight500Plus": {
+          "starts": 2,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中山|flat|dirt|1800|右|maiden-new|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 12,
+      "totalWins": 1,
+      "features": {
+        "bodyWeight500Plus": {
+          "starts": 2,
+          "wins": 1
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中山|flat|dirt|1200|右|class-1|3歳以上|open|定量",
+      "raceCount": 1,
+      "totalStarts": 16,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 2,
+          "wins": 0
+        },
+        "bodyWeight500Plus": {
+          "starts": 4,
+          "wins": 0
+        },
+        "lastStartWon": {
+          "starts": 1,
+          "wins": 0
+        },
+        "wonSameDistance": {
+          "starts": 1,
+          "wins": 0
+        },
+        "wonSameVenue": {
+          "starts": 1,
+          "wins": 0
+        },
+        "wonSameSurface": {
+          "starts": 1,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "阪神|flat|dirt|1400|右|maiden|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 11,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 3,
+          "wins": 1
+        },
+        "bodyWeight500Plus": {
+          "starts": 2,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "阪神|flat|turf|1600|右 外|maiden|2歳|female-only|馬齢",
+      "raceCount": 1,
+      "totalStarts": 14,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 2,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "阪神|flat|dirt|1800|右|maiden|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 9,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 4,
+          "wins": 0
+        },
+        "bodyWeight500Plus": {
+          "starts": 1,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "阪神|flat|turf|1800|右 外|maiden|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 8,
+      "totalWins": 1,
+      "features": {
+        "lastStartTop3": {
+          "starts": 3,
+          "wins": 1
+        },
+        "bodyWeight500Plus": {
+          "starts": 1,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "阪神|flat|turf|2000|右|maiden-new|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 8,
+      "totalWins": 1,
+      "features": {
+        "bodyWeight500Plus": {
+          "starts": 1,
+          "wins": 0
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "阪神|flat|dirt|1200|右|maiden-new|2歳|open|馬齢",
+      "raceCount": 1,
+      "totalStarts": 9,
+      "totalWins": 1,
+      "features": {}
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "阪神|flat|dirt|1800|右|class-1|3歳以上|open|定量",
+      "raceCount": 1,
+      "totalStarts": 11,
+      "totalWins": 1,
+      "features": {
+        "bodyWeight500Plus": {
+          "starts": 3,
+          "wins": 0
+        },
+        "lastStartTop3": {
+          "starts": 2,
+          "wins": 0
+        },
+        "wonSameDistance": {
+          "starts": 1,
+          "wins": 0
+        },
+        "wonSameVenue": {
+          "starts": 1,
+          "wins": 0
+        },
+        "wonSameSurface": {
+          "starts": 1,
+          "wins": 0
+        }
+      }
     }
   ],
   "processedRaceIds": [
@@ -627597,7 +627978,29 @@
     "50f61c9707eec6b5f5e3",
     "ccc2de479db8ad46b819",
     "15dfc75c8e740a981c44",
-    "de98910e629a06dabbcc"
+    "de98910e629a06dabbcc",
+    "a159a7ac0d740b5a1373",
+    "cff4498e38027b48bdd7",
+    "5bd9d76ad166b05f3adc",
+    "59c64c1b3965ba35ed30",
+    "f1a80341d208d994560d",
+    "ddc653f39d6c806f599c",
+    "4b6487f89a07f5d4fabe",
+    "17ed36b30bd2023db217",
+    "5f1d5c9b2a72174a6032",
+    "e98e73701809bb48092c",
+    "f3fd7ac8a969d92482be",
+    "4755f212eb94d6cf4e49",
+    "d111560f99052bdd9377",
+    "4d0aa6875e2993b56e2e",
+    "f588191962afa2c9435e",
+    "3ace20c5733fbf2f620d",
+    "00a6a7cfaa7e75016e4e",
+    "1afd6d1d20514d81937d",
+    "14039bc46523f759d639",
+    "8b8c191bd3fb6f01b1b0",
+    "1a77e41c97d18715d825",
+    "a22c785eef355d86cc02"
   ],
   "horses": {
     "d6c7d782796686f168d7": {
@@ -863450,13 +863853,19 @@
       "updatedAt": "2026-08-22"
     },
     "56d669d854ae4105f9c9": {
-      "lastRaceDate": "2026-09-26",
-      "lastFinish": 4,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-09-26"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1600
+      ],
+      "wonVenues": [
+        "阪神"
+      ],
+      "wonSurfaces": [
+        "turf"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
     },
     "46834a8b989a1bb97b79": {
       "lastRaceDate": "2026-11-29",
@@ -863468,13 +863877,13 @@
       "updatedAt": "2026-11-29"
     },
     "ac54e9962d9bec83fa25": {
-      "lastRaceDate": "2026-08-22",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-08-22"
+      "updatedAt": "2026-12-05"
     },
     "d07ea63575a4eb51db28": {
       "lastRaceDate": "2026-11-21",
@@ -863504,13 +863913,13 @@
       "updatedAt": "2026-11-07"
     },
     "7fad2b8bc0db7e5704ef": {
-      "lastRaceDate": "2026-09-05",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-05"
+      "updatedAt": "2026-12-05"
     },
     "f7b23895bdf97ca3c804": {
       "lastRaceDate": "2026-08-22",
@@ -863588,13 +863997,13 @@
       "updatedAt": "2026-08-22"
     },
     "e5d46ac4eb6327576946": {
-      "lastRaceDate": "2026-11-21",
-      "lastFinish": 12,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-05"
     },
     "0e5876443794b56f819f": {
       "lastRaceDate": "2026-09-13",
@@ -867148,31 +867557,31 @@
       "updatedAt": "2026-10-18"
     },
     "4a0c3fadcb01ac5eab11": {
-      "lastRaceDate": "2026-10-03",
-      "lastFinish": 14,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-03"
+      "updatedAt": "2026-12-05"
     },
     "6f25cf7eff29dcce6ddc": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 17,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "2e302a95d357e42d5f1d": {
-      "lastRaceDate": "2026-09-13",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-13"
+      "updatedAt": "2026-12-05"
     },
     "e12514cc3887bb57a5ad": {
       "lastRaceDate": "2026-10-11",
@@ -868354,13 +868763,13 @@
       "updatedAt": "2026-11-14"
     },
     "df1c93b9a6b98e2763aa": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 16,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "9d573603f30153bf454a": {
       "lastRaceDate": "2026-11-29",
@@ -868450,13 +868859,13 @@
       "updatedAt": "2026-11-15"
     },
     "1af7f7a4e1775d37d919": {
-      "lastRaceDate": "2026-10-25",
-      "lastFinish": 13,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-25"
+      "updatedAt": "2026-12-05"
     },
     "d7a078e800d1a03bf5fa": {
       "lastRaceDate": "2026-10-31",
@@ -868687,8 +869096,8 @@
       "updatedAt": "2026-09-05"
     },
     "3b1cc836643e4d9d139d": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [
         1000
       ],
@@ -868699,7 +869108,7 @@
         "dirt"
       ],
       "highestWonClassRank": 0,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "454b5836e5e9fc148c00": {
       "lastRaceDate": "2026-08-29",
@@ -869225,8 +869634,8 @@
       "updatedAt": "2026-09-06"
     },
     "ad2efa9421c00574594a": {
-      "lastRaceDate": "2026-09-12",
-      "lastFinish": 1,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [
         1200
       ],
@@ -869237,7 +869646,7 @@
         "dirt"
       ],
       "highestWonClassRank": 0,
-      "updatedAt": "2026-09-12"
+      "updatedAt": "2026-12-05"
     },
     "dd9a5531bfbd5ce70702": {
       "lastRaceDate": "2026-09-12",
@@ -869933,13 +870342,13 @@
       "updatedAt": "2026-11-07"
     },
     "9e8ee81a42fa2bc11c71": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "5c30437ea5836895b1fd": {
       "lastRaceDate": "2026-08-23",
@@ -871136,13 +871545,13 @@
       "updatedAt": "2026-11-22"
     },
     "b05ca5132a14b76ed4b3": {
-      "lastRaceDate": "2026-10-24",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-24"
+      "updatedAt": "2026-12-05"
     },
     "3359e7c3c660345a182c": {
       "lastRaceDate": "2026-10-25",
@@ -871181,13 +871590,13 @@
       "updatedAt": "2026-08-23"
     },
     "13d67db7e2ccbb6bb39a": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 12,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "b49a7be4579ab755bb69": {
       "lastRaceDate": "2026-08-23",
@@ -871334,13 +871743,13 @@
       "updatedAt": "2026-11-08"
     },
     "c69cfd9f4bf4b1a270cb": {
-      "lastRaceDate": "2026-11-08",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-08"
+      "updatedAt": "2026-12-05"
     },
     "d81423396418a4dde541": {
       "lastRaceDate": "2026-10-18",
@@ -872739,22 +873148,22 @@
       "updatedAt": "2026-11-28"
     },
     "515a4a2e7c67c25cab09": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 4,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
-    },
-    "a038113c459844ab7e77": {
-      "lastRaceDate": "2026-10-04",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-04"
+      "updatedAt": "2026-12-05"
+    },
+    "a038113c459844ab7e77": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
     },
     "6b5539a94a9df86908b2": {
       "lastRaceDate": "2026-10-03",
@@ -872766,13 +873175,13 @@
       "updatedAt": "2026-10-03"
     },
     "5cc8cbce58bfa464447d": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 2,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "64e7add029a5133693bc": {
       "lastRaceDate": "2026-11-21",
@@ -872811,13 +873220,13 @@
       "updatedAt": "2026-08-29"
     },
     "47cc4406da31725f347f": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 16,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 14,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "8d903470891b866398e5": {
       "lastRaceDate": "2026-08-29",
@@ -872877,13 +873286,19 @@
       "updatedAt": "2026-11-22"
     },
     "342242c5d19b96d97348": {
-      "lastRaceDate": "2026-09-21",
-      "lastFinish": 8,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-09-21"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1400
+      ],
+      "wonVenues": [
+        "中京"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
     },
     "eebf2b85bae5f1a7603d": {
       "lastRaceDate": "2026-11-15",
@@ -873390,13 +873805,13 @@
       "updatedAt": "2026-09-05"
     },
     "3e042d48189fe99734db": {
-      "lastRaceDate": "2026-11-08",
-      "lastFinish": 16,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-08"
+      "updatedAt": "2026-12-05"
     },
     "754fe17841ee3c89f6e3": {
       "lastRaceDate": "2026-08-29",
@@ -873558,13 +873973,13 @@
       "updatedAt": "2026-10-12"
     },
     "d4348a3d948d8b2b8845": {
-      "lastRaceDate": "2026-08-29",
-      "lastFinish": 8,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-08-29"
+      "updatedAt": "2026-12-05"
     },
     "8c079eb1c354ef36cfa6": {
       "lastRaceDate": "2026-08-29",
@@ -873678,13 +874093,13 @@
       "updatedAt": "2026-11-30"
     },
     "6d732b9669fd4ddf362f": {
-      "lastRaceDate": "2026-10-24",
-      "lastFinish": 15,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-24"
+      "updatedAt": "2026-12-05"
     },
     "990a8748a018302650dd": {
       "lastRaceDate": "2026-10-10",
@@ -873897,13 +874312,13 @@
       "updatedAt": "2026-09-12"
     },
     "cb5fd3013839202104ad": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 16,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 14,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "89f6c5bc98e102243143": {
       "lastRaceDate": "2026-08-29",
@@ -873963,13 +874378,13 @@
       "updatedAt": "2026-11-23"
     },
     "4afdb15e286d34efaa22": {
-      "lastRaceDate": "2026-11-22",
-      "lastFinish": 16,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-22"
+      "updatedAt": "2026-12-05"
     },
     "073786d7b63ff7310c56": {
       "lastRaceDate": "2026-08-29",
@@ -874404,13 +874819,13 @@
       "updatedAt": "2026-11-21"
     },
     "580c4ce01030cf3d6c2e": {
-      "lastRaceDate": "2026-09-20",
-      "lastFinish": 15,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-20"
+      "updatedAt": "2026-12-05"
     },
     "5b8042ed47f421344881": {
       "lastRaceDate": "2026-08-29",
@@ -874449,13 +874864,13 @@
       "updatedAt": "2026-11-29"
     },
     "7e19c9d24ebf23f8375f": {
-      "lastRaceDate": "2026-11-08",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-08"
+      "updatedAt": "2026-12-05"
     },
     "644569692e42630f08a5": {
       "lastRaceDate": "2026-08-29",
@@ -875183,13 +875598,13 @@
       "updatedAt": "2026-10-25"
     },
     "17cfb37f3f853d8a6b97": {
-      "lastRaceDate": "2026-09-21",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-21"
+      "updatedAt": "2026-12-05"
     },
     "c9887009bdd674d07615": {
       "lastRaceDate": "2026-09-20",
@@ -875419,8 +875834,8 @@
       "updatedAt": "2026-11-08"
     },
     "f046132cf28ffcbefc4d": {
-      "lastRaceDate": "2026-09-13",
-      "lastFinish": 1,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [
         1800
       ],
@@ -875431,7 +875846,7 @@
         "dirt"
       ],
       "highestWonClassRank": 0,
-      "updatedAt": "2026-09-13"
+      "updatedAt": "2026-12-05"
     },
     "7596953b482b6e9ad627": {
       "lastRaceDate": "2026-09-13",
@@ -876685,13 +877100,13 @@
       "updatedAt": "2026-09-21"
     },
     "575b942bb4338874673f": {
-      "lastRaceDate": "2026-09-06",
-      "lastFinish": 2,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-06"
+      "updatedAt": "2026-12-05"
     },
     "c7d6c5d358aba9ae24d9": {
       "lastRaceDate": "2026-11-21",
@@ -877528,31 +877943,31 @@
       "updatedAt": "2026-09-19"
     },
     "6e49a62dde405062aae6": {
-      "lastRaceDate": "2026-10-31",
-      "lastFinish": 2,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-31"
+      "updatedAt": "2026-12-05"
     },
     "2c19a44461700d03a2d9": {
-      "lastRaceDate": "2026-09-27",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-27"
+      "updatedAt": "2026-12-05"
     },
     "cf7b3efe1076423a0052": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "aba004ca52ffd287f909": {
       "lastRaceDate": "2026-10-18",
@@ -877903,22 +878318,22 @@
       "updatedAt": "2026-10-11"
     },
     "bb516d6a3688f2662472": {
-      "lastRaceDate": "2026-09-19",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-19"
+      "updatedAt": "2026-12-05"
     },
     "83cfeaa3882c4fced7f6": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 2,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "c46de8c6055ce97013c7": {
       "lastRaceDate": "2026-11-07",
@@ -878167,13 +878582,13 @@
       "updatedAt": "2026-11-29"
     },
     "eba00dc2ab95f5e6dc80": {
-      "lastRaceDate": "2026-08-30",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-08-30"
+      "updatedAt": "2026-12-05"
     },
     "08128e885066aeff2372": {
       "lastRaceDate": "2026-09-21",
@@ -878194,13 +878609,13 @@
       "updatedAt": "2026-08-30"
     },
     "4c417931604fba9de5b9": {
-      "lastRaceDate": "2026-09-12",
-      "lastFinish": 8,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-12"
+      "updatedAt": "2026-12-05"
     },
     "98018db43cf905d160c4": {
       "lastRaceDate": "2026-10-12",
@@ -880125,13 +880540,13 @@
       "updatedAt": "2026-11-23"
     },
     "cdf05e96a859f91ebe4c": {
-      "lastRaceDate": "2026-09-06",
-      "lastFinish": 14,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 13,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-06"
+      "updatedAt": "2026-12-05"
     },
     "480746baaed71d4bb6c9": {
       "lastRaceDate": "2026-09-05",
@@ -881674,13 +882089,13 @@
       "updatedAt": "2026-10-17"
     },
     "e1e68d0f49484efe19b9": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 13,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "0ee989cac2633a847a9b": {
       "lastRaceDate": "2026-10-12",
@@ -881713,13 +882128,19 @@
       "updatedAt": "2026-11-29"
     },
     "1ed2c10a2efe43b77a9b": {
-      "lastRaceDate": "2026-08-30",
-      "lastFinish": 7,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-08-30"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1200
+      ],
+      "wonVenues": [
+        "中京"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 1,
+      "updatedAt": "2026-12-05"
     },
     "06feddea803f8e847418": {
       "lastRaceDate": "2026-10-24",
@@ -881977,13 +882398,13 @@
       "updatedAt": "2026-11-29"
     },
     "0cbc986ecd9b5431874f": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 8,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 13,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "fc57e636d38909481c1c": {
       "lastRaceDate": "2026-09-20",
@@ -882187,13 +882608,13 @@
       "updatedAt": "2026-11-07"
     },
     "89ae219b1c6e23bd683b": {
-      "lastRaceDate": "2026-09-05",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-05"
+      "updatedAt": "2026-12-05"
     },
     "805bbadf6f8672b004c9": {
       "lastRaceDate": "2026-10-17",
@@ -882247,13 +882668,13 @@
       "updatedAt": "2026-11-23"
     },
     "01749011afa0ad71f1c0": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 13,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "56d4a90884d276897f5c": {
       "lastRaceDate": "2026-11-14",
@@ -882445,13 +882866,13 @@
       "updatedAt": "2026-10-25"
     },
     "da092acd5fa14b4bb2bf": {
-      "lastRaceDate": "2026-10-10",
-      "lastFinish": 13,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-10"
+      "updatedAt": "2026-12-05"
     },
     "ab4306831856f5522431": {
       "lastRaceDate": "2026-09-22",
@@ -882682,13 +883103,13 @@
       "updatedAt": "2026-09-26"
     },
     "8f6e94508ceb4619116d": {
-      "lastRaceDate": "2026-09-26",
-      "lastFinish": 15,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 12,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-26"
+      "updatedAt": "2026-12-05"
     },
     "113f9691923b46eeaa5c": {
       "lastRaceDate": "2026-09-20",
@@ -882760,13 +883181,13 @@
       "updatedAt": "2026-11-23"
     },
     "270a0512d2b1ff49d8ec": {
-      "lastRaceDate": "2026-10-03",
-      "lastFinish": 8,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-03"
+      "updatedAt": "2026-12-05"
     },
     "f2128e8572070d641de1": {
       "lastRaceDate": "2026-09-05",
@@ -882922,13 +883343,13 @@
       "updatedAt": "2026-09-05"
     },
     "57677cdc2478a06b3b7c": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "faf7d57310843867683e": {
       "lastRaceDate": "2026-11-15",
@@ -883774,8 +884195,8 @@
       "updatedAt": "2026-11-15"
     },
     "b2e0e35d287ee8f66a0e": {
-      "lastRaceDate": "2026-09-21",
-      "lastFinish": 2,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [
         1800
       ],
@@ -883786,7 +884207,7 @@
         "dirt"
       ],
       "highestWonClassRank": 0,
-      "updatedAt": "2026-09-21"
+      "updatedAt": "2026-12-05"
     },
     "d39b0230516fea24f290": {
       "lastRaceDate": "2026-09-05",
@@ -884047,13 +884468,13 @@
       "updatedAt": "2026-11-28"
     },
     "e17c49e69d2d1ebf80ab": {
-      "lastRaceDate": "2026-11-07",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "ea9eca5f7963af70d8eb": {
       "lastRaceDate": "2026-10-25",
@@ -884080,13 +884501,19 @@
       "updatedAt": "2026-10-03"
     },
     "0a0dcc59b7c0c8648286": {
-      "lastRaceDate": "2026-10-03",
-      "lastFinish": 2,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-10-03"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1400
+      ],
+      "wonVenues": [
+        "阪神"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
     },
     "ebd06ce6a49fad9501f3": {
       "lastRaceDate": "2026-09-26",
@@ -884107,13 +884534,13 @@
       "updatedAt": "2026-09-13"
     },
     "a467524d79395842145d": {
-      "lastRaceDate": "2026-09-05",
-      "lastFinish": 10,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-05"
+      "updatedAt": "2026-12-05"
     },
     "0f2a2fc2a9a5735814a5": {
       "lastRaceDate": "2026-11-21",
@@ -884219,13 +884646,13 @@
       "updatedAt": "2026-09-05"
     },
     "947727559a65d6df1eb1": {
-      "lastRaceDate": "2026-09-05",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-05"
+      "updatedAt": "2026-12-05"
     },
     "5d15a1e0db993b8736c3": {
       "lastRaceDate": "2026-10-24",
@@ -884817,13 +885244,13 @@
       "updatedAt": "2026-11-15"
     },
     "7a1710a88ea69d8bc6b3": {
-      "lastRaceDate": "2026-09-26",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-26"
+      "updatedAt": "2026-12-05"
     },
     "08a63e143feb0a425d99": {
       "lastRaceDate": "2026-11-08",
@@ -884862,13 +885289,13 @@
       "updatedAt": "2026-11-15"
     },
     "1c7d1e81579984a29e93": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 12,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "5dc45e620e5fc65a04ce": {
       "lastRaceDate": "2026-11-30",
@@ -885137,13 +885564,13 @@
       "updatedAt": "2026-10-04"
     },
     "c31ae848c9c83b2267e0": {
-      "lastRaceDate": "2026-09-21",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-21"
+      "updatedAt": "2026-12-05"
     },
     "1dfbbabe2dfe4bce6125": {
       "lastRaceDate": "2026-11-07",
@@ -886210,13 +886637,13 @@
       "updatedAt": "2026-09-22"
     },
     "f5af4ccfcca01a054025": {
-      "lastRaceDate": "2026-09-19",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-19"
+      "updatedAt": "2026-12-05"
     },
     "ca1955a03f4ce8913310": {
       "lastRaceDate": "2026-10-25",
@@ -887034,13 +887461,13 @@
       "updatedAt": "2026-10-03"
     },
     "62c3810f7c9c242a1611": {
-      "lastRaceDate": "2026-10-11",
-      "lastFinish": 8,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 12,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-11"
+      "updatedAt": "2026-12-05"
     },
     "47141edcd0cb3dc651bf": {
       "lastRaceDate": "2026-09-06",
@@ -888009,13 +888436,13 @@
       "updatedAt": "2026-09-26"
     },
     "16b77bd74afcf524fc0e": {
-      "lastRaceDate": "2026-11-21",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-05"
     },
     "ea98e0ff65c5020f1eec": {
       "lastRaceDate": "2026-11-22",
@@ -888990,13 +889417,13 @@
       "updatedAt": "2026-09-12"
     },
     "0b01ffca1e3e1aab8ea7": {
-      "lastRaceDate": "2026-10-10",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-10"
+      "updatedAt": "2026-12-05"
     },
     "21f6456a24abbc4b8770": {
       "lastRaceDate": "2026-11-15",
@@ -889534,13 +889961,13 @@
       "updatedAt": "2026-11-23"
     },
     "4f482fc13aa371358759": {
-      "lastRaceDate": "2026-11-22",
-      "lastFinish": 11,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-22"
+      "updatedAt": "2026-12-05"
     },
     "16233efc9dcba6241b52": {
       "lastRaceDate": "2026-11-28",
@@ -890015,13 +890442,13 @@
       "updatedAt": "2026-11-29"
     },
     "7467dd1cf78c9b651eba": {
-      "lastRaceDate": "2026-09-27",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-27"
+      "updatedAt": "2026-12-05"
     },
     "0551d029e6812978fd9f": {
       "lastRaceDate": "2026-09-27",
@@ -890992,13 +891419,13 @@
       "updatedAt": "2026-09-26"
     },
     "6fa55bc0abc5f2ba5988": {
-      "lastRaceDate": "2026-09-26",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-26"
+      "updatedAt": "2026-12-05"
     },
     "c83414bc9dec11e631ea": {
       "lastRaceDate": "2026-11-08",
@@ -891121,13 +891548,13 @@
       "updatedAt": "2026-11-23"
     },
     "9270cf2d6f6f74458e40": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "2b3454046f64a622d1ec": {
       "lastRaceDate": "2026-10-31",
@@ -891508,13 +891935,13 @@
       "updatedAt": "2026-09-13"
     },
     "83285d44e8b03e32c9d6": {
-      "lastRaceDate": "2026-10-10",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-10"
+      "updatedAt": "2026-12-05"
     },
     "fe47f9712d2feb2ea47c": {
       "lastRaceDate": "2026-09-13",
@@ -892123,13 +892550,13 @@
       "updatedAt": "2026-11-23"
     },
     "4a958f65ef04fb91a12b": {
-      "lastRaceDate": "2026-09-13",
-      "lastFinish": 12,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-13"
+      "updatedAt": "2026-12-05"
     },
     "fb62912adc24cf3a35bc": {
       "lastRaceDate": "2026-09-13",
@@ -892150,13 +892577,13 @@
       "updatedAt": "2026-09-13"
     },
     "eb7c5df7acc62f0be5b9": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "14088affb8d3eb78bec2": {
       "lastRaceDate": "2026-09-13",
@@ -892211,13 +892638,13 @@
       "updatedAt": "2026-11-23"
     },
     "370ded42f57895f8f394": {
-      "lastRaceDate": "2026-10-18",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-18"
+      "updatedAt": "2026-12-05"
     },
     "da1d4e767e2d1a59a1ab": {
       "lastRaceDate": "2026-09-20",
@@ -892999,13 +893426,13 @@
       "updatedAt": "2026-11-15"
     },
     "2c4765bd60e59d4ecf71": {
-      "lastRaceDate": "2026-10-11",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-11"
+      "updatedAt": "2026-12-05"
     },
     "89ddfec561c84be0693b": {
       "lastRaceDate": "2026-11-30",
@@ -894589,13 +895016,13 @@
       "updatedAt": "2026-10-18"
     },
     "baa1aa052989876900b4": {
-      "lastRaceDate": "2026-10-12",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-12"
+      "updatedAt": "2026-12-05"
     },
     "31e63c463d17840d34f5": {
       "lastRaceDate": "2026-11-14",
@@ -895062,13 +895489,13 @@
       "updatedAt": "2026-11-07"
     },
     "db099c7dd320997cd99d": {
-      "lastRaceDate": "2026-11-08",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-08"
+      "updatedAt": "2026-12-05"
     },
     "08225c10fa92ddd57348": {
       "lastRaceDate": "2026-11-15",
@@ -895140,22 +895567,22 @@
       "updatedAt": "2026-10-03"
     },
     "86b0826ff98a32a2cac6": {
-      "lastRaceDate": "2026-09-20",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-20"
+      "updatedAt": "2026-12-05"
     },
     "3086a8f5acc283bf798a": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "5c76bfea4b038e8337b7": {
       "lastRaceDate": "2026-09-20",
@@ -895311,13 +895738,13 @@
       "updatedAt": "2026-10-24"
     },
     "7a53321b653adf6561f8": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 15,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 12,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "fb5ec8a5a7545c198459": {
       "lastRaceDate": "2026-11-22",
@@ -895359,13 +895786,13 @@
       "updatedAt": "2026-11-01"
     },
     "4d887735a1dd3b920b57": {
-      "lastRaceDate": "2026-11-21",
-      "lastFinish": 8,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-05"
     },
     "8535b68b0f966e9ce975": {
       "lastRaceDate": "2026-10-31",
@@ -895440,13 +895867,13 @@
       "updatedAt": "2026-11-21"
     },
     "0183b3ed823e6bb294cb": {
-      "lastRaceDate": "2026-09-20",
-      "lastFinish": 13,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 15,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-20"
+      "updatedAt": "2026-12-05"
     },
     "5f7559088a2b211e4630": {
       "lastRaceDate": "2026-09-20",
@@ -895458,13 +895885,13 @@
       "updatedAt": "2026-09-20"
     },
     "d0d24b59aeebd7ea434b": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 16,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "af70056dd7bc39f7c7da": {
       "lastRaceDate": "2026-10-25",
@@ -895536,13 +895963,13 @@
       "updatedAt": "2026-10-24"
     },
     "a1df614635aebd39a0a8": {
-      "lastRaceDate": "2026-09-20",
-      "lastFinish": 12,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 16,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-20"
+      "updatedAt": "2026-12-05"
     },
     "81766e6bf80e4f434a9f": {
       "lastRaceDate": "2026-11-15",
@@ -896130,13 +896557,13 @@
       "updatedAt": "2026-11-08"
     },
     "2c42ceaca02ea283b52d": {
-      "lastRaceDate": "2026-10-11",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-11"
+      "updatedAt": "2026-12-05"
     },
     "9070bf96d26c904fd1ef": {
       "lastRaceDate": "2026-10-11",
@@ -896253,13 +896680,13 @@
       "updatedAt": "2026-10-25"
     },
     "c3df6194c51be3d53d08": {
-      "lastRaceDate": "2026-10-10",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-10"
+      "updatedAt": "2026-12-05"
     },
     "067f6a2a7161900f28a4": {
       "lastRaceDate": "2026-09-20",
@@ -896271,13 +896698,13 @@
       "updatedAt": "2026-09-20"
     },
     "5ef7ba7b2cb3094e4836": {
-      "lastRaceDate": "2026-10-10",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-10"
+      "updatedAt": "2026-12-05"
     },
     "1673f1132b9f5d71bb78": {
       "lastRaceDate": "2026-10-10",
@@ -896307,13 +896734,13 @@
       "updatedAt": "2026-09-20"
     },
     "c85604d3f1d811160528": {
-      "lastRaceDate": "2026-11-21",
-      "lastFinish": 14,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 15,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-05"
     },
     "ddaecede6e4c14644994": {
       "lastRaceDate": "2026-09-20",
@@ -896487,13 +896914,13 @@
       "updatedAt": "2026-09-26"
     },
     "7416d4a5052271e0d517": {
-      "lastRaceDate": "2026-10-04",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-04"
+      "updatedAt": "2026-12-05"
     },
     "a9f1d0a0ca03f2d8cabe": {
       "lastRaceDate": "2026-10-17",
@@ -898125,13 +898552,13 @@
       "updatedAt": "2026-11-14"
     },
     "2c0d79a077edd8892cd5": {
-      "lastRaceDate": "2026-09-21",
-      "lastFinish": 14,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 15,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-21"
+      "updatedAt": "2026-12-05"
     },
     "3dedd4f97f6d8262b92e": {
       "lastRaceDate": "2026-09-22",
@@ -898648,13 +899075,13 @@
       "updatedAt": "2026-09-22"
     },
     "7b519be0231f25ce49ab": {
-      "lastRaceDate": "2026-11-21",
-      "lastFinish": 10,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-05"
     },
     "08c94a31dd925bb95f45": {
       "lastRaceDate": "2026-09-22",
@@ -899272,13 +899699,13 @@
       "updatedAt": "2026-11-07"
     },
     "f73cdf1b53da136e47ba": {
-      "lastRaceDate": "2026-09-26",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-26"
+      "updatedAt": "2026-12-05"
     },
     "8ffadb9f174277445c10": {
       "lastRaceDate": "2026-11-23",
@@ -899500,13 +899927,13 @@
       "updatedAt": "2026-09-26"
     },
     "f3bab1fe2fbcfa9e3467": {
-      "lastRaceDate": "2026-11-21",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-05"
     },
     "52585b43a83922e705e8": {
       "lastRaceDate": "2026-10-10",
@@ -900361,13 +900788,13 @@
       "updatedAt": "2026-09-26"
     },
     "956b1640b86e3f84017c": {
-      "lastRaceDate": "2026-09-26",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-26"
+      "updatedAt": "2026-12-05"
     },
     "0d9b778bda39eb782575": {
       "lastRaceDate": "2026-10-11",
@@ -900415,13 +900842,19 @@
       "updatedAt": "2026-09-26"
     },
     "46d024e5d27831d7796d": {
-      "lastRaceDate": "2026-10-17",
-      "lastFinish": 4,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-10-17"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1800
+      ],
+      "wonVenues": [
+        "阪神"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 1,
+      "updatedAt": "2026-12-05"
     },
     "41c0b860f699d53476b1": {
       "lastRaceDate": "2026-10-17",
@@ -900536,13 +900969,13 @@
       "updatedAt": "2026-09-26"
     },
     "2ef25369456302e303c7": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 12,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "e12ce957335846ac761c": {
       "lastRaceDate": "2026-10-17",
@@ -902377,13 +902810,13 @@
       "updatedAt": "2026-10-24"
     },
     "91131635fa6a330741f0": {
-      "lastRaceDate": "2026-09-27",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-27"
+      "updatedAt": "2026-12-05"
     },
     "5eb581afd3f731a7bc2d": {
       "lastRaceDate": "2026-11-29",
@@ -902431,13 +902864,13 @@
       "updatedAt": "2026-10-17"
     },
     "0dec6d7431a77df3ae22": {
-      "lastRaceDate": "2026-09-27",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-09-27"
+      "updatedAt": "2026-12-05"
     },
     "bd733b93d6c28e191bae": {
       "lastRaceDate": "2026-09-27",
@@ -902527,13 +902960,13 @@
       "updatedAt": "2026-10-10"
     },
     "41a70ddc423009d7b243": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 14,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "6c1fe4abeaab06ecfa94": {
       "lastRaceDate": "2026-10-18",
@@ -903220,13 +903653,19 @@
       "updatedAt": "2026-10-25"
     },
     "78d37fb831c1dc96d67d": {
-      "lastRaceDate": "2026-11-21",
-      "lastFinish": 3,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1600
+      ],
+      "wonVenues": [
+        "中山"
+      ],
+      "wonSurfaces": [
+        "turf"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
     },
     "9104f9c6fdd41c18dba5": {
       "lastRaceDate": "2026-10-03",
@@ -903583,13 +904022,13 @@
       "updatedAt": "2026-10-31"
     },
     "7390863a3de995a9c1e0": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "c155f342772e6ab41147": {
       "lastRaceDate": "2026-10-25",
@@ -903601,13 +904040,13 @@
       "updatedAt": "2026-10-25"
     },
     "f27baf6e7d077e7ec004": {
-      "lastRaceDate": "2026-10-18",
-      "lastFinish": 12,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-18"
+      "updatedAt": "2026-12-05"
     },
     "447d50393f122a207c12": {
       "lastRaceDate": "2026-10-03",
@@ -903826,13 +904265,13 @@
       "updatedAt": "2026-11-21"
     },
     "274c22f9ee50e570687e": {
-      "lastRaceDate": "2026-10-10",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-10"
+      "updatedAt": "2026-12-05"
     },
     "c0db38c6295ec7cf9741": {
       "lastRaceDate": "2026-10-25",
@@ -904405,13 +904844,13 @@
       "updatedAt": "2026-11-14"
     },
     "9826f9127eec6f7b77d9": {
-      "lastRaceDate": "2026-10-24",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-24"
+      "updatedAt": "2026-12-05"
     },
     "f56f1b3e3adca922e185": {
       "lastRaceDate": "2026-10-03",
@@ -904507,13 +904946,13 @@
       "updatedAt": "2026-11-22"
     },
     "955f95b9693b428c3fbe": {
-      "lastRaceDate": "2026-11-01",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-05"
     },
     "42652b410863f8db12cb": {
       "lastRaceDate": "2026-10-03",
@@ -904654,13 +905093,13 @@
       "updatedAt": "2026-11-15"
     },
     "01d54539ba5c3cb418fa": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 13,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "80943e5b0f22c423110e": {
       "lastRaceDate": "2026-10-03",
@@ -904726,13 +905165,13 @@
       "updatedAt": "2026-11-15"
     },
     "44c0a96e99f7d1d9d498": {
-      "lastRaceDate": "2026-10-24",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-24"
+      "updatedAt": "2026-12-05"
     },
     "52a6ff824e166d0fb47c": {
       "lastRaceDate": "2026-11-14",
@@ -905263,22 +905702,22 @@
       "updatedAt": "2026-11-14"
     },
     "28992525fc0b60e70211": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 12,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "f0bc8a043f16db13885b": {
-      "lastRaceDate": "2026-11-21",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-05"
     },
     "9f76007583197f8aed82": {
       "lastRaceDate": "2026-11-21",
@@ -905554,13 +905993,13 @@
       "updatedAt": "2026-10-10"
     },
     "a10a74b7ca86a2cedfab": {
-      "lastRaceDate": "2026-10-04",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 12,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-04"
+      "updatedAt": "2026-12-05"
     },
     "c408f8ec21f0425bc54e": {
       "lastRaceDate": "2026-10-04",
@@ -905737,13 +906176,13 @@
       "updatedAt": "2026-11-23"
     },
     "64f34be89ebe4da9fc2e": {
-      "lastRaceDate": "2026-10-25",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-25"
+      "updatedAt": "2026-12-05"
     },
     "9e7be37615a5618a2a39": {
       "lastRaceDate": "2026-10-25",
@@ -905998,13 +906437,13 @@
       "updatedAt": "2026-10-24"
     },
     "7f9d4b50b0af99a645e4": {
-      "lastRaceDate": "2026-10-04",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-04"
+      "updatedAt": "2026-12-05"
     },
     "786f5b05ccd6d2cc1f21": {
       "lastRaceDate": "2026-10-04",
@@ -906133,13 +906572,13 @@
       "updatedAt": "2026-11-29"
     },
     "1d7db482e0dea2f24e1f": {
-      "lastRaceDate": "2026-10-25",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-25"
+      "updatedAt": "2026-12-05"
     },
     "b473d9ad0e4ad0c1c4ba": {
       "lastRaceDate": "2026-10-18",
@@ -908002,13 +908441,13 @@
       "updatedAt": "2026-10-25"
     },
     "2751d8c032d72bc4c33a": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "904b977638375f72fef9": {
       "lastRaceDate": "2026-11-07",
@@ -908161,13 +908600,13 @@
       "updatedAt": "2026-10-10"
     },
     "a51f57b069f5cffa190a": {
-      "lastRaceDate": "2026-11-21",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-05"
     },
     "2ff6d9c70faecfc7be7e": {
       "lastRaceDate": "2026-10-10",
@@ -908401,13 +908840,13 @@
       "updatedAt": "2026-11-22"
     },
     "c8c2fd94af55b22ecc98": {
-      "lastRaceDate": "2026-11-01",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-05"
     },
     "15f3c017824b8aaa7d03": {
       "lastRaceDate": "2026-10-10",
@@ -908698,13 +909137,13 @@
       "updatedAt": "2026-11-07"
     },
     "f2f1437279980df81f41": {
-      "lastRaceDate": "2026-10-10",
-      "lastFinish": 13,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-10"
+      "updatedAt": "2026-12-05"
     },
     "a3e46770a0c295606f14": {
       "lastRaceDate": "2026-10-10",
@@ -909483,13 +909922,13 @@
       "updatedAt": "2026-10-11"
     },
     "8dc7d7a38cb993c5acb9": {
-      "lastRaceDate": "2026-10-11",
-      "lastFinish": 10,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-11"
+      "updatedAt": "2026-12-05"
     },
     "9b417e7993e8df9abd91": {
       "lastRaceDate": "2026-11-15",
@@ -909723,13 +910162,13 @@
       "updatedAt": "2026-10-31"
     },
     "d17cda68a63dde6a2a76": {
-      "lastRaceDate": "2026-10-11",
-      "lastFinish": 8,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-11"
+      "updatedAt": "2026-12-05"
     },
     "a3a24de4c5a8d166c07e": {
       "lastRaceDate": "2026-11-15",
@@ -911326,13 +911765,13 @@
       "updatedAt": "2026-11-14"
     },
     "b98bb93266a6ba648766": {
-      "lastRaceDate": "2026-10-12",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-12"
+      "updatedAt": "2026-12-05"
     },
     "77d48bcb6bf405448ea6": {
       "lastRaceDate": "2026-11-23",
@@ -911530,13 +911969,13 @@
       "updatedAt": "2026-10-24"
     },
     "e8fd7633287d883219fd": {
-      "lastRaceDate": "2026-10-12",
-      "lastFinish": 15,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 18,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-12"
+      "updatedAt": "2026-12-05"
     },
     "2cead0c9bf209eef251f": {
       "lastRaceDate": "2026-10-31",
@@ -911590,13 +912029,13 @@
       "updatedAt": "2026-10-12"
     },
     "5adb8286098714f160a7": {
-      "lastRaceDate": "2026-11-01",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-05"
     },
     "8fb8b11bc0ef6cac22bc": {
       "lastRaceDate": "2026-11-15",
@@ -911740,13 +912179,13 @@
       "updatedAt": "2026-10-12"
     },
     "f34c58e8cce4930f2908": {
-      "lastRaceDate": "2026-10-12",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 12,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-12"
+      "updatedAt": "2026-12-05"
     },
     "7392b4a0e1e1ea0cae4c": {
       "lastRaceDate": "2026-10-12",
@@ -912112,13 +912551,13 @@
       "updatedAt": "2026-10-24"
     },
     "23dca9edd4485982df18": {
-      "lastRaceDate": "2026-10-12",
-      "lastFinish": 11,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-12"
+      "updatedAt": "2026-12-05"
     },
     "5600198ee08c5d6db1fd": {
       "lastRaceDate": "2026-10-25",
@@ -912157,13 +912596,13 @@
       "updatedAt": "2026-10-12"
     },
     "7ae56733e81e28ebbcdd": {
-      "lastRaceDate": "2026-10-12",
-      "lastFinish": 16,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-12"
+      "updatedAt": "2026-12-05"
     },
     "69fe31e85eb14fcb3514": {
       "lastRaceDate": "2026-10-12",
@@ -912400,13 +912839,13 @@
       "updatedAt": "2026-10-24"
     },
     "8e527782fc395cd25590": {
-      "lastRaceDate": "2026-10-18",
-      "lastFinish": 10,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-18"
+      "updatedAt": "2026-12-05"
     },
     "793ec20f0aad2b5817dc": {
       "lastRaceDate": "2026-10-12",
@@ -912487,13 +912926,13 @@
       "updatedAt": "2026-11-28"
     },
     "bef1d86e16a5eef6c9e8": {
-      "lastRaceDate": "2026-10-12",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-12"
+      "updatedAt": "2026-12-05"
     },
     "058a64c3f6985e6a5141": {
       "lastRaceDate": "2026-10-12",
@@ -913954,13 +914393,13 @@
       "updatedAt": "2026-10-17"
     },
     "e681bb0e32b027b42a39": {
-      "lastRaceDate": "2026-11-22",
-      "lastFinish": 2,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-22"
+      "updatedAt": "2026-12-05"
     },
     "bf8a691919108c7d12b6": {
       "lastRaceDate": "2026-11-01",
@@ -914095,13 +914534,19 @@
       "updatedAt": "2026-10-17"
     },
     "0a1a1eac254c5c433180": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 3,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1800
+      ],
+      "wonVenues": [
+        "阪神"
+      ],
+      "wonSurfaces": [
+        "turf"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
     },
     "f098dc48332d25000c98": {
       "lastRaceDate": "2026-10-17",
@@ -914305,22 +914750,22 @@
       "updatedAt": "2026-10-17"
     },
     "e1db36c951500f4d8ed3": {
-      "lastRaceDate": "2026-11-21",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-05"
     },
     "9eadf9a7bd469e7cdab0": {
-      "lastRaceDate": "2026-11-22",
-      "lastFinish": 18,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-22"
+      "updatedAt": "2026-12-05"
     },
     "af820c0cc2180ca54e40": {
       "lastRaceDate": "2026-11-07",
@@ -914707,13 +915152,13 @@
       "updatedAt": "2026-11-08"
     },
     "08479c232deb5418368f": {
-      "lastRaceDate": "2026-10-17",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-17"
+      "updatedAt": "2026-12-05"
     },
     "143474d81020eacbc05a": {
       "lastRaceDate": "2026-10-17",
@@ -914875,13 +915320,13 @@
       "updatedAt": "2026-11-14"
     },
     "f09ef47860b7a84162cb": {
-      "lastRaceDate": "2026-10-31",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-31"
+      "updatedAt": "2026-12-05"
     },
     "33fa9451333bdb7c72b1": {
       "lastRaceDate": "2026-10-17",
@@ -915220,13 +915665,13 @@
       "updatedAt": "2026-10-17"
     },
     "2f2791d9bb19071c5ce9": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "94088da112c2223f20f0": {
       "lastRaceDate": "2026-11-15",
@@ -915808,13 +916253,13 @@
       "updatedAt": "2026-10-17"
     },
     "1eac3baa232b4eebf366": {
-      "lastRaceDate": "2026-11-08",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-08"
+      "updatedAt": "2026-12-05"
     },
     "f15d2ae9a7178de239f8": {
       "lastRaceDate": "2026-11-08",
@@ -916393,13 +916838,13 @@
       "updatedAt": "2026-11-08"
     },
     "a3d89beaa1f542c31399": {
-      "lastRaceDate": "2026-10-31",
-      "lastFinish": 16,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-31"
+      "updatedAt": "2026-12-05"
     },
     "7b2733463391c9c037c8": {
       "lastRaceDate": "2026-11-29",
@@ -916510,13 +916955,13 @@
       "updatedAt": "2026-11-29"
     },
     "c60ea9cdba9b162419d2": {
-      "lastRaceDate": "2026-11-14",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "cb3540bac498bc52cf6a": {
       "lastRaceDate": "2026-11-07",
@@ -916528,13 +916973,13 @@
       "updatedAt": "2026-11-07"
     },
     "50d1a9ae7af0636868ad": {
-      "lastRaceDate": "2026-10-18",
-      "lastFinish": 12,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-18"
+      "updatedAt": "2026-12-05"
     },
     "e9aebfd43abcf3c2b070": {
       "lastRaceDate": "2026-11-23",
@@ -916693,13 +917138,13 @@
       "updatedAt": "2026-10-31"
     },
     "ebd07ae8eb288aaf990a": {
-      "lastRaceDate": "2026-10-18",
-      "lastFinish": 12,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-18"
+      "updatedAt": "2026-12-05"
     },
     "18bda47b088ba21a0335": {
       "lastRaceDate": "2026-11-22",
@@ -916720,13 +917165,19 @@
       "updatedAt": "2026-10-18"
     },
     "e53fa398c5e514dbfbee": {
-      "lastRaceDate": "2026-10-18",
-      "lastFinish": 15,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-10-18"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1600
+      ],
+      "wonVenues": [
+        "中京"
+      ],
+      "wonSurfaces": [
+        "turf"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
     },
     "38b20f35581c67646cfe": {
       "lastRaceDate": "2026-11-07",
@@ -916738,13 +917189,13 @@
       "updatedAt": "2026-11-07"
     },
     "23fee3ce636f9f9072d7": {
-      "lastRaceDate": "2026-10-18",
-      "lastFinish": 17,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-18"
+      "updatedAt": "2026-12-05"
     },
     "4ba1157fe51130e3cd2e": {
       "lastRaceDate": "2026-10-18",
@@ -916927,13 +917378,13 @@
       "updatedAt": "2026-11-14"
     },
     "921920673e6fab4ac093": {
-      "lastRaceDate": "2026-10-18",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-18"
+      "updatedAt": "2026-12-05"
     },
     "3606c5886305d7bdbd51": {
       "lastRaceDate": "2026-11-22",
@@ -917041,13 +917492,13 @@
       "updatedAt": "2026-10-31"
     },
     "b1ac22062c240cfc5934": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 11,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "19226e829d33a408768a": {
       "lastRaceDate": "2026-10-18",
@@ -917095,13 +917546,13 @@
       "updatedAt": "2026-11-08"
     },
     "bc1bd8075868800390be": {
-      "lastRaceDate": "2026-10-18",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-18"
+      "updatedAt": "2026-12-05"
     },
     "318a9c1506f2089ba379": {
       "lastRaceDate": "2026-10-18",
@@ -917638,13 +918089,13 @@
       "updatedAt": "2026-11-07"
     },
     "c7e7b8d211c7b8a86b20": {
-      "lastRaceDate": "2026-10-18",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-18"
+      "updatedAt": "2026-12-05"
     },
     "69c5f5d4e65dd1074f91": {
       "lastRaceDate": "2026-10-31",
@@ -917893,13 +918344,13 @@
       "updatedAt": "2026-11-01"
     },
     "ce8bd420b4cded7223ec": {
-      "lastRaceDate": "2026-11-23",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "9c7ae4a609b5519b78c0": {
       "lastRaceDate": "2026-10-18",
@@ -918670,13 +919121,13 @@
       "updatedAt": "2026-11-15"
     },
     "aae1a6798eb1214c9196": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "ecc1d373a5c31ace8b8f": {
       "lastRaceDate": "2026-10-24",
@@ -919516,13 +919967,13 @@
       "updatedAt": "2026-11-15"
     },
     "c7df3d306839dff06fb9": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 13,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "2e9c4b7ad16406f15c71": {
       "lastRaceDate": "2026-10-24",
@@ -919639,13 +920090,13 @@
       "updatedAt": "2026-11-14"
     },
     "f332e9bda37c822af355": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "ef99c9b6782e0397a2b1": {
       "lastRaceDate": "2026-11-29",
@@ -919795,13 +920246,13 @@
       "updatedAt": "2026-11-29"
     },
     "7db5c919ffe6e8a0251d": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 14,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "3e8c4c4331e0cd1e4cf1": {
       "lastRaceDate": "2026-11-15",
@@ -919960,22 +920411,28 @@
       "updatedAt": "2026-11-28"
     },
     "8131ac95c1619cab6892": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 2,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1200
+      ],
+      "wonVenues": [
+        "中山"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
     },
     "cc2163a0851e3d6a06ec": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "4189a2257bc1fa7ef660": {
       "lastRaceDate": "2026-11-14",
@@ -920077,13 +920534,13 @@
       "updatedAt": "2026-11-07"
     },
     "db9cb0f17a9d44182578": {
-      "lastRaceDate": "2026-10-24",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 14,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-24"
+      "updatedAt": "2026-12-05"
     },
     "d8dd93f08e735911fb09": {
       "lastRaceDate": "2026-10-24",
@@ -920899,13 +921356,13 @@
       "updatedAt": "2026-11-14"
     },
     "33a663630d1b5e72cc8d": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 13,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "9f728ddaf5cacf7fe5b6": {
       "lastRaceDate": "2026-10-25",
@@ -920917,13 +921374,13 @@
       "updatedAt": "2026-10-25"
     },
     "a1308b095edc88e4e012": {
-      "lastRaceDate": "2026-11-14",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "c4a1cd4dbb3bafc5dec2": {
       "lastRaceDate": "2026-11-21",
@@ -921061,13 +921518,13 @@
       "updatedAt": "2026-11-14"
     },
     "4a79184bec191bc2d693": {
-      "lastRaceDate": "2026-10-25",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-25"
+      "updatedAt": "2026-12-05"
     },
     "e15ecc9fd63b3908b7d4": {
       "lastRaceDate": "2026-10-25",
@@ -922510,13 +922967,13 @@
       "updatedAt": "2026-11-22"
     },
     "fe888c3b56742724c65f": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "1d377bf7e3bcaaa07b2e": {
       "lastRaceDate": "2026-11-28",
@@ -922864,13 +923321,13 @@
       "updatedAt": "2026-11-21"
     },
     "548d7656c4fa38ea56a3": {
-      "lastRaceDate": "2026-10-31",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-10-31"
+      "updatedAt": "2026-12-05"
     },
     "bb330c537cae53a58dd3": {
       "lastRaceDate": "2026-10-31",
@@ -923089,13 +923546,19 @@
       "updatedAt": "2026-10-31"
     },
     "47c6f4bbe2d45476dbb0": {
-      "lastRaceDate": "2026-10-31",
-      "lastFinish": 3,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-10-31"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        2000
+      ],
+      "wonVenues": [
+        "中京"
+      ],
+      "wonSurfaces": [
+        "turf"
+      ],
+      "highestWonClassRank": 1,
+      "updatedAt": "2026-12-05"
     },
     "ac31dee2d72c3c5cd9ff": {
       "lastRaceDate": "2026-10-31",
@@ -923230,13 +923693,13 @@
       "updatedAt": "2026-11-29"
     },
     "d9e5f1cf551e11bd54f3": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "4a442a56e432adc882c0": {
       "lastRaceDate": "2026-11-01",
@@ -923824,13 +924287,13 @@
       "updatedAt": "2026-11-01"
     },
     "410c7482b286bb3378f3": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 11,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 15,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "e4d00a38bc7caa54026d": {
       "lastRaceDate": "2026-11-01",
@@ -924208,13 +924671,13 @@
       "updatedAt": "2026-11-01"
     },
     "012a7398d1028499b731": {
-      "lastRaceDate": "2026-11-07",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "bfe1cb25b0fd4af877f9": {
       "lastRaceDate": "2026-11-07",
@@ -924235,13 +924698,13 @@
       "updatedAt": "2026-11-07"
     },
     "b541f31b92b3e3500d8b": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 10,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "b84bb34160f0497e06d5": {
       "lastRaceDate": "2026-11-28",
@@ -924253,13 +924716,13 @@
       "updatedAt": "2026-11-28"
     },
     "302457dcbcedb30aa016": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "10551740459134f716f3": {
       "lastRaceDate": "2026-11-22",
@@ -924307,13 +924770,13 @@
       "updatedAt": "2026-11-07"
     },
     "97e4943044580058db30": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 13,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "8447a25012fc3dfb7742": {
       "lastRaceDate": "2026-11-07",
@@ -924427,13 +924890,13 @@
       "updatedAt": "2026-11-21"
     },
     "f801d14c3306a6ce54a8": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "bb0a2ed468f6c3c16b65": {
       "lastRaceDate": "2026-11-21",
@@ -924454,13 +924917,13 @@
       "updatedAt": "2026-11-23"
     },
     "a9297ebb3c0b4e1e65c0": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "d7e5ed8155fb83cc3046": {
       "lastRaceDate": "2026-11-21",
@@ -924817,13 +925280,13 @@
       "updatedAt": "2026-11-29"
     },
     "38e28b9b89b0ffa6ed66": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "1f41bca3950f6131c6d5": {
       "lastRaceDate": "2026-11-07",
@@ -925543,13 +926006,13 @@
       "updatedAt": "2026-11-07"
     },
     "74fdf3c8948d3cf27a5f": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 16,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 15,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-12-05"
     },
     "c318dd3fc6251f479d49": {
       "lastRaceDate": "2026-11-07",
@@ -925813,13 +926276,19 @@
       "updatedAt": "2026-11-23"
     },
     "54a7cc8730cb7767031d": {
-      "lastRaceDate": "2026-11-07",
-      "lastFinish": 6,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-07"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1900
+      ],
+      "wonVenues": [
+        "中京"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 1,
+      "updatedAt": "2026-12-05"
     },
     "18c49b7a1a9d9b16401c": {
       "lastRaceDate": "2026-11-07",
@@ -925969,13 +926438,13 @@
       "updatedAt": "2026-11-08"
     },
     "6789d598ab3ee1f352ca": {
-      "lastRaceDate": "2026-11-08",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-08"
+      "updatedAt": "2026-12-05"
     },
     "3a285de35072ba735494": {
       "lastRaceDate": "2026-11-21",
@@ -926086,13 +926555,13 @@
       "updatedAt": "2026-11-08"
     },
     "68ef0129a7533105c0f7": {
-      "lastRaceDate": "2026-11-08",
-      "lastFinish": 12,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-08"
+      "updatedAt": "2026-12-05"
     },
     "62299e77189919bd81ff": {
       "lastRaceDate": "2026-11-22",
@@ -926494,13 +926963,13 @@
       "updatedAt": "2026-11-08"
     },
     "2eb8871596aab7796bd7": {
-      "lastRaceDate": "2026-11-08",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-08"
+      "updatedAt": "2026-12-05"
     },
     "ead34a6337a74780171b": {
       "lastRaceDate": "2026-11-08",
@@ -926959,13 +927428,19 @@
       "updatedAt": "2026-11-08"
     },
     "37bd4c8dc3af61d2ca81": {
-      "lastRaceDate": "2026-11-08",
-      "lastFinish": 4,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-08"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1200
+      ],
+      "wonVenues": [
+        "中山"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 1,
+      "updatedAt": "2026-12-05"
     },
     "52febf0fe0b98538e5b8": {
       "lastRaceDate": "2026-11-08",
@@ -927376,13 +927851,13 @@
       "updatedAt": "2026-11-21"
     },
     "58a43dfaea4d0b2feadf": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "1f0e150bfcec4fb99ec2": {
       "lastRaceDate": "2026-11-23",
@@ -927781,13 +928256,13 @@
       "updatedAt": "2026-11-28"
     },
     "71c90d03a8a9967f0f05": {
-      "lastRaceDate": "2026-11-14",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "4c33addf8a7b1a5c0679": {
       "lastRaceDate": "2026-11-28",
@@ -927874,13 +928349,19 @@
       "updatedAt": "2026-11-28"
     },
     "a07d353bc1532c06d88a": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 5,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1800
+      ],
+      "wonVenues": [
+        "中山"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
     },
     "e768403b6430a884a170": {
       "lastRaceDate": "2026-11-14",
@@ -927943,13 +928424,13 @@
       "updatedAt": "2026-11-14"
     },
     "7833632d662c0fda878b": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "2a9455d65cbcc907e8dd": {
       "lastRaceDate": "2026-11-14",
@@ -928111,13 +928592,13 @@
       "updatedAt": "2026-11-14"
     },
     "14a61c7e13090df86e8c": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 17,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "23d52c35d06b62929069": {
       "lastRaceDate": "2026-11-14",
@@ -928288,13 +928769,13 @@
       "updatedAt": "2026-11-14"
     },
     "1e09ec1171c5217d328b": {
-      "lastRaceDate": "2026-11-14",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 12,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "902bfecc22353c57ff46": {
       "lastRaceDate": "2026-11-14",
@@ -928573,13 +929054,13 @@
       "updatedAt": "2026-11-14"
     },
     "6702d63206583a25a802": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "d461ef671b4e1e4ef5b8": {
       "lastRaceDate": "2026-11-14",
@@ -928645,13 +929126,13 @@
       "updatedAt": "2026-11-14"
     },
     "109b3d2d3d20d9304b7c": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 13,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 12,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "2a27cc4d830b12c757e7": {
       "lastRaceDate": "2026-11-14",
@@ -928705,13 +929186,13 @@
       "updatedAt": "2026-11-14"
     },
     "76827aab52aae11b92fd": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 10,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "54bb0d188e1858c2b10b": {
       "lastRaceDate": "2026-11-14",
@@ -928723,13 +929204,13 @@
       "updatedAt": "2026-11-14"
     },
     "2b2691220575daa12d2f": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 16,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 14,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "f5e504cda9d22cc40641": {
       "lastRaceDate": "2026-11-14",
@@ -928882,13 +929363,13 @@
       "updatedAt": "2026-11-14"
     },
     "ff4f957ffd8a9ac14d4a": {
-      "lastRaceDate": "2026-11-14",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-14"
+      "updatedAt": "2026-12-05"
     },
     "01886387e0634c7ed62a": {
       "lastRaceDate": "2026-11-29",
@@ -929170,22 +929651,22 @@
       "updatedAt": "2026-11-15"
     },
     "43c937e1a0e9bfffbe13": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "51fcc11f6cb9fee62b2d": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 14,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "feeb163b1d32256b9cc7": {
       "lastRaceDate": "2026-11-15",
@@ -929242,13 +929723,13 @@
       "updatedAt": "2026-11-15"
     },
     "66b8b7c75fa7319742bd": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 14,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 13,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "51ef61a4e87f159daf7b": {
       "lastRaceDate": "2026-11-15",
@@ -929380,13 +929861,13 @@
       "updatedAt": "2026-11-28"
     },
     "de3eb8323b5026422176": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "6fe5ea97871dfd06343b": {
       "lastRaceDate": "2026-11-15",
@@ -929407,13 +929888,19 @@
       "updatedAt": "2026-11-15"
     },
     "8ca92d2ec440eb902dcb": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 8,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1800
+      ],
+      "wonVenues": [
+        "中山"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
     },
     "3d6ab92a95a2fbfb6431": {
       "lastRaceDate": "2026-11-15",
@@ -929461,13 +929948,13 @@
       "updatedAt": "2026-11-30"
     },
     "847626b6e8fe878e370f": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 11,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "1470267b4df406e7016d": {
       "lastRaceDate": "2026-11-15",
@@ -929506,13 +929993,13 @@
       "updatedAt": "2026-11-15"
     },
     "5d3e277fa3484fcc9a4c": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 10,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 13,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "3869f9cd653d0399f79b": {
       "lastRaceDate": "2026-11-15",
@@ -929584,13 +930071,13 @@
       "updatedAt": "2026-11-28"
     },
     "4fdee6de1360c2277818": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "a058c16f1a04d998c51a": {
       "lastRaceDate": "2026-11-15",
@@ -929638,13 +930125,13 @@
       "updatedAt": "2026-11-15"
     },
     "07ce17de2f28c6191d1d": {
-      "lastRaceDate": "2026-11-15",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "ce1e0fc8953233cd9168": {
       "lastRaceDate": "2026-11-15",
@@ -929665,22 +930152,28 @@
       "updatedAt": "2026-11-29"
     },
     "df31bee41a33ec97abda": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 14,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1800
+      ],
+      "wonVenues": [
+        "阪神"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
     },
     "981e3c00fd68d0d249d3": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 15,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "55caedbc9e6407ed988b": {
       "lastRaceDate": "2026-11-15",
@@ -929884,13 +930377,13 @@
       "updatedAt": "2026-11-15"
     },
     "e0769ac2e7ba8b676108": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 4,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "f1beb4a841bc68bfaa82": {
       "lastRaceDate": "2026-11-29",
@@ -929902,13 +930395,13 @@
       "updatedAt": "2026-11-29"
     },
     "d50d7e1791641336be88": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "f8a36089d37cfe057cd0": {
       "lastRaceDate": "2026-11-15",
@@ -929980,13 +930473,13 @@
       "updatedAt": "2026-11-15"
     },
     "7ec65b6c7f487f898282": {
-      "lastRaceDate": "2026-11-15",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 9,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "a62cc74f95e1c5c8d6c5": {
       "lastRaceDate": "2026-11-15",
@@ -930094,13 +930587,13 @@
       "updatedAt": "2026-11-15"
     },
     "bc6b9cf22482f30aca7e": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 2,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "0ceac3a96a99538778d7": {
       "lastRaceDate": "2026-11-29",
@@ -930181,22 +930674,22 @@
       "updatedAt": "2026-11-15"
     },
     "803f982bc76015886814": {
-      "lastRaceDate": "2026-11-15",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "3cad99343261882aee2f": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 3,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
     },
     "bebf7320f91c80a46145": {
       "lastRaceDate": "2026-11-15",
@@ -930226,22 +930719,22 @@
       "updatedAt": "2026-11-28"
     },
     "29c6b8618e655790c7c0": {
-      "lastRaceDate": "2026-11-15",
-      "lastFinish": 7,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
-    },
-    "f74d1d44365cf5df878b": {
-      "lastRaceDate": "2026-11-15",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 8,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-05"
+    },
+    "f74d1d44365cf5df878b": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
     },
     "f7fefc7fba57c8e32084": {
       "lastRaceDate": "2026-11-15",
@@ -930679,13 +931172,13 @@
       "updatedAt": "2026-11-21"
     },
     "aea04a4769ef95d69f7a": {
-      "lastRaceDate": "2026-11-21",
-      "lastFinish": 10,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 13,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-12-05"
     },
     "cdae4810ce4d167b3b05": {
       "lastRaceDate": "2026-11-21",
@@ -930856,13 +931349,19 @@
       "updatedAt": "2026-11-21"
     },
     "c456e58b78995b2c00c0": {
-      "lastRaceDate": "2026-11-21",
-      "lastFinish": 8,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-21"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1800
+      ],
+      "wonVenues": [
+        "中京"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 1,
+      "updatedAt": "2026-12-05"
     },
     "599535748114ecfac2d4": {
       "lastRaceDate": "2026-11-21",
@@ -931597,22 +932096,28 @@
       "updatedAt": "2026-11-22"
     },
     "24548dab17720e156d7f": {
-      "lastRaceDate": "2026-11-22",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 2,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-22"
+      "updatedAt": "2026-12-05"
     },
     "6c62178896ca5ba40a7b": {
-      "lastRaceDate": "2026-11-22",
-      "lastFinish": 3,
-      "wonDistances": [],
-      "wonVenues": [],
-      "wonSurfaces": [],
-      "highestWonClassRank": null,
-      "updatedAt": "2026-11-22"
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        2000
+      ],
+      "wonVenues": [
+        "中京"
+      ],
+      "wonSurfaces": [
+        "turf"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
     },
     "250abf6250eb3e424660": {
       "lastRaceDate": "2026-11-22",
@@ -931768,13 +932273,13 @@
       "updatedAt": "2026-11-22"
     },
     "dac92988bfc5daf8633a": {
-      "lastRaceDate": "2026-11-22",
-      "lastFinish": 9,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 12,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-22"
+      "updatedAt": "2026-12-05"
     },
     "a942547449368e441979": {
       "lastRaceDate": "2026-11-22",
@@ -931987,13 +932492,13 @@
       "updatedAt": "2026-11-22"
     },
     "5897170328cad5fe9425": {
-      "lastRaceDate": "2026-11-22",
+      "lastRaceDate": "2026-12-05",
       "lastFinish": 13,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-22"
+      "updatedAt": "2026-12-05"
     },
     "4641a17a478e4826459e": {
       "lastRaceDate": "2026-11-22",
@@ -932122,13 +932627,13 @@
       "updatedAt": "2026-11-22"
     },
     "f1fa3d8770e2deaf4c0a": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 14,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "84606afbefbd31f19e28": {
       "lastRaceDate": "2026-11-23",
@@ -932404,13 +932909,13 @@
       "updatedAt": "2026-11-23"
     },
     "8bd221fd19a0df1e6862": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 5,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 14,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "7c8253bdfd5d262253d3": {
       "lastRaceDate": "2026-11-23",
@@ -932476,13 +932981,13 @@
       "updatedAt": "2026-11-23"
     },
     "44e232424d0f980fbf99": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 13,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 14,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "0ef1ea72f7bddf5a6ae8": {
       "lastRaceDate": "2026-11-23",
@@ -932521,13 +933026,13 @@
       "updatedAt": "2026-11-23"
     },
     "e6251c27a3b203f58043": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 7,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "e05c6bb4b53f487feaf1": {
       "lastRaceDate": "2026-11-23",
@@ -932758,13 +933263,13 @@
       "updatedAt": "2026-11-23"
     },
     "47120235a9044e262f6d": {
-      "lastRaceDate": "2026-11-23",
-      "lastFinish": 6,
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 14,
       "wonDistances": [],
       "wonVenues": [],
       "wonSurfaces": [],
       "highestWonClassRank": null,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-05"
     },
     "5a33e29fa4394d794a92": {
       "lastRaceDate": "2026-11-23",
@@ -934919,6 +935424,567 @@
       "wonSurfaces": [],
       "highestWonClassRank": null,
       "updatedAt": "2026-11-30"
+    },
+    "3984257122a99267c866": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "1fd86601d15ce6f2ca4e": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "2853f04d13f631b06a80": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1400
+      ],
+      "wonVenues": [
+        "中京"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 1,
+      "updatedAt": "2026-12-05"
+    },
+    "791f1fa348a48798e384": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "d51709222fdeed37adf7": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "303cbb951a0b790a4c44": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "ccb83bed70769006358c": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "8b1532bfb1cc59e9ff92": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "d272fc8265e4399dbe8b": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "1604f6f2c38390de32c5": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "d835749568293766bd02": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "683c71d4e1462150964b": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "7c35a661f35a210e5147": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "8db01196636e49e00a26": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "d5faeac0c0b40c7e4405": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "d47174ccdd8ffa8cad18": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 13,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "4348a576fc5f5c084370": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        2000
+      ],
+      "wonVenues": [
+        "中山"
+      ],
+      "wonSurfaces": [
+        "turf"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
+    },
+    "fc7ea084bde757b771cd": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "308a97e43776deee7054": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "8ec86bf46137def3aa9e": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "6cfb7ce7872019c9d932": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "bb1c0dbcc89454621333": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "e2cf7107bb048695d0de": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "b2fc20c861dfd7fb7d2d": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "d9152efa49a669fc7e2f": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "2a0c6f76e26c7c9ef2fb": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "5477ce98281cfb75299f": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1800
+      ],
+      "wonVenues": [
+        "中山"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
+    },
+    "b6f6a80da20dbc78dbfd": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "79998f7fc6272b4a0761": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "d029a972af2f0aa2bf9f": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "a127329d12d77763d606": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "35b2d344bd359a5db8aa": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "a8d8e272508d2bae1750": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "1c0c2820c31f241aa8e2": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "5ada4b2415db2c40b048": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "277ccb5e213711a4fc56": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 10,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "1da955a495484c7f2e3f": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 11,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "f722062f76b6191b191b": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 12,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "a986e5ed703d280ae55d": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "3dc55987a986a6d87b47": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 16,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "15f8b1f899b7f01e2f6c": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "8fc279915e3cf44444b9": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "ae6a6c3fdb7f48e38898": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        2000
+      ],
+      "wonVenues": [
+        "阪神"
+      ],
+      "wonSurfaces": [
+        "turf"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
+    },
+    "3bd9de4480b3d85fbdd5": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "eb0e183352fac9c53646": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "ca3d53a6b5ee32aa9927": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "a6108c4c810a8358010f": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "375cb12bf9437e868b3b": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "6ce3e7850176a7d3db2d": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "be1568708130f52df8a0": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "767d432ac455cb85bf03": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 1,
+      "wonDistances": [
+        1200
+      ],
+      "wonVenues": [
+        "阪神"
+      ],
+      "wonSurfaces": [
+        "dirt"
+      ],
+      "highestWonClassRank": 0,
+      "updatedAt": "2026-12-05"
+    },
+    "d2fc77039a2bcdb47d72": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 2,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "560fc72a4e840fe0f4d2": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 3,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "2536fb87950aa3950e02": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 4,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "172742caf83116292465": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 5,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "6ee9bb6d82a6a1ae6360": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 6,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "c301bdec2e118196e039": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 7,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "33237ae72de263f4e64b": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 8,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
+    },
+    "3143aad3051e869099bd": {
+      "lastRaceDate": "2026-12-05",
+      "lastFinish": 9,
+      "wonDistances": [],
+      "wonVenues": [],
+      "wonSurfaces": [],
+      "highestWonClassRank": null,
+      "updatedAt": "2026-12-05"
     }
   }
 }
