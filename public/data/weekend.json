@@ -4,8 +4,10 @@
     "fetchedAt": "2026-12-11T17:08:42.546Z",
     "historyStart": "2016-12-10",
     "historyEnd": "2026-12-10",
-    "status": "fresh",
-    "warnings": []
+    "status": "stale",
+    "warnings": [
+      "本次自動更新失敗：JRA responded with HTTP 403 for https://www.jra.go.jp/"
+    ]
   },
   "meetings": [
     {
