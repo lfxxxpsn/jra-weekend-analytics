@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T09:40:36.854Z",
+  "generatedAt": "2026-12-19T15:15:39.637Z",
   "buckets": [
     {
       "month": "2016-12",
@@ -585494,37 +585494,37 @@
     {
       "month": "2026-12",
       "conditionKey": "中京|flat|dirt|1800|左|class-1|3歳以上|open|定量",
-      "raceCount": 8,
-      "totalStarts": 99,
-      "totalWins": 8,
+      "raceCount": 9,
+      "totalStarts": 115,
+      "totalWins": 9,
       "features": {
         "lastStartTop3": {
-          "starts": 18,
-          "wins": 5
+          "starts": 21,
+          "wins": 6
         },
         "lastStartWon": {
-          "starts": 5,
-          "wins": 3
+          "starts": 6,
+          "wins": 4
         },
         "bodyWeight500Plus": {
-          "starts": 29,
-          "wins": 2
+          "starts": 34,
+          "wins": 3
         },
         "wonSameDistance": {
-          "starts": 5,
-          "wins": 3
+          "starts": 6,
+          "wins": 4
         },
         "wonSameSurface": {
-          "starts": 6,
-          "wins": 3
+          "starts": 8,
+          "wins": 4
         },
         "wonSameVenue": {
-          "starts": 3,
-          "wins": 3
+          "starts": 4,
+          "wins": 4
         },
         "wonSameOrHigherClass": {
-          "starts": 3,
-          "wins": 3
+          "starts": 4,
+          "wins": 4
         }
       }
     },
@@ -585601,37 +585601,37 @@
     {
       "month": "2026-12",
       "conditionKey": "中京|flat|turf|2000|左|maiden|2歳|open|馬齢",
-      "raceCount": 5,
-      "totalStarts": 88,
-      "totalWins": 5,
+      "raceCount": 6,
+      "totalStarts": 106,
+      "totalWins": 6,
       "features": {
         "lastStartTop3": {
-          "starts": 17,
-          "wins": 4
+          "starts": 20,
+          "wins": 5
         },
         "bodyWeight500Plus": {
-          "starts": 13,
+          "starts": 14,
           "wins": 2
         },
         "lastStartWon": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameDistance": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameVenue": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameSurface": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameOrHigherClass": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         }
       }
     },
@@ -585675,87 +585675,50 @@
     {
       "month": "2026-12",
       "conditionKey": "中京|flat|dirt|1200|左|class-1|3歳以上|open|定量",
-      "raceCount": 7,
-      "totalStarts": 92,
-      "totalWins": 7,
+      "raceCount": 8,
+      "totalStarts": 108,
+      "totalWins": 8,
       "features": {
         "bodyWeight500Plus": {
-          "starts": 29,
+          "starts": 34,
           "wins": 0
         },
         "wonSameSurface": {
-          "starts": 6,
-          "wins": 4
+          "starts": 7,
+          "wins": 5
         },
         "lastStartTop3": {
-          "starts": 16,
-          "wins": 3
+          "starts": 19,
+          "wins": 4
         },
         "lastStartWon": {
-          "starts": 3,
-          "wins": 3
+          "starts": 4,
+          "wins": 4
         },
         "wonSameDistance": {
-          "starts": 4,
-          "wins": 4
+          "starts": 5,
+          "wins": 5
         },
         "wonSameVenue": {
-          "starts": 4,
-          "wins": 4
+          "starts": 5,
+          "wins": 5
         },
         "wonSameOrHigherClass": {
-          "starts": 3,
-          "wins": 3
+          "starts": 4,
+          "wins": 4
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "中京|flat|turf|2000|左|class-1|3歳以上|open|定量",
-      "raceCount": 3,
-      "totalStarts": 39,
-      "totalWins": 3,
+      "raceCount": 4,
+      "totalStarts": 55,
+      "totalWins": 4,
       "features": {
         "lastStartTop3": {
-          "starts": 6,
-          "wins": 2
-        },
-        "bodyWeight500Plus": {
-          "starts": 8,
-          "wins": 1
-        },
-        "lastStartWon": {
-          "starts": 2,
-          "wins": 1
-        },
-        "wonSameDistance": {
-          "starts": 3,
-          "wins": 1
-        },
-        "wonSameVenue": {
-          "starts": 1,
-          "wins": 1
-        },
-        "wonSameSurface": {
-          "starts": 3,
-          "wins": 1
-        },
-        "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 1
-        }
-      }
-    },
-    {
-      "month": "2026-12",
-      "conditionKey": "中山|flat|dirt|1200|右|maiden|2歳|open|馬齢",
-      "raceCount": 7,
-      "totalStarts": 106,
-      "totalWins": 7,
-      "features": {
-        "lastStartTop3": {
-          "starts": 17,
-          "wins": 5
+          "starts": 9,
+          "wins": 3
         },
         "bodyWeight500Plus": {
           "starts": 12,
@@ -585763,59 +585726,96 @@
         },
         "lastStartWon": {
           "starts": 3,
-          "wins": 3
+          "wins": 2
         },
         "wonSameDistance": {
-          "starts": 3,
-          "wins": 3
+          "starts": 5,
+          "wins": 2
         },
         "wonSameVenue": {
-          "starts": 3,
-          "wins": 3
+          "starts": 2,
+          "wins": 2
         },
         "wonSameSurface": {
-          "starts": 3,
-          "wins": 3
+          "starts": 5,
+          "wins": 2
         },
         "wonSameOrHigherClass": {
-          "starts": 3,
-          "wins": 3
+          "starts": 2,
+          "wins": 2
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中山|flat|dirt|1200|右|maiden|2歳|open|馬齢",
+      "raceCount": 8,
+      "totalStarts": 122,
+      "totalWins": 8,
+      "features": {
+        "lastStartTop3": {
+          "starts": 20,
+          "wins": 6
+        },
+        "bodyWeight500Plus": {
+          "starts": 12,
+          "wins": 2
+        },
+        "lastStartWon": {
+          "starts": 4,
+          "wins": 4
+        },
+        "wonSameDistance": {
+          "starts": 4,
+          "wins": 4
+        },
+        "wonSameVenue": {
+          "starts": 4,
+          "wins": 4
+        },
+        "wonSameSurface": {
+          "starts": 4,
+          "wins": 4
+        },
+        "wonSameOrHigherClass": {
+          "starts": 4,
+          "wins": 4
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "中山|flat|dirt|1800|右|maiden|2歳|female-only|馬齢",
-      "raceCount": 3,
-      "totalStarts": 38,
-      "totalWins": 3,
+      "raceCount": 4,
+      "totalStarts": 54,
+      "totalWins": 4,
       "features": {
         "lastStartTop3": {
-          "starts": 7,
-          "wins": 2
+          "starts": 10,
+          "wins": 3
         },
         "lastStartWon": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameDistance": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameVenue": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameSurface": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "bodyWeight500Plus": {
-          "starts": 3,
+          "starts": 6,
           "wins": 0
         }
       }
@@ -585860,185 +585860,185 @@
     {
       "month": "2026-12",
       "conditionKey": "中山|flat|dirt|1800|右|maiden|2歳|open|馬齢",
-      "raceCount": 8,
-      "totalStarts": 114,
-      "totalWins": 8,
+      "raceCount": 9,
+      "totalStarts": 130,
+      "totalWins": 9,
       "features": {
         "lastStartTop3": {
-          "starts": 15,
-          "wins": 4
+          "starts": 18,
+          "wins": 5
         },
         "bodyWeight500Plus": {
-          "starts": 29,
+          "starts": 32,
           "wins": 2
         },
         "lastStartWon": {
-          "starts": 3,
-          "wins": 3
+          "starts": 4,
+          "wins": 4
         },
         "wonSameDistance": {
-          "starts": 3,
-          "wins": 3
+          "starts": 4,
+          "wins": 4
         },
         "wonSameVenue": {
-          "starts": 3,
-          "wins": 3
+          "starts": 4,
+          "wins": 4
         },
         "wonSameSurface": {
-          "starts": 3,
-          "wins": 3
+          "starts": 4,
+          "wins": 4
         },
         "wonSameOrHigherClass": {
-          "starts": 3,
-          "wins": 3
+          "starts": 4,
+          "wins": 4
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "中山|flat|turf|2000|右|maiden-new|2歳|open|馬齢",
-      "raceCount": 3,
-      "totalStarts": 35,
-      "totalWins": 3,
+      "raceCount": 4,
+      "totalStarts": 50,
+      "totalWins": 4,
       "features": {
         "bodyWeight500Plus": {
-          "starts": 7,
-          "wins": 1
+          "starts": 10,
+          "wins": 2
         },
         "lastStartWon": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "lastStartTop3": {
-          "starts": 3,
-          "wins": 1
+          "starts": 6,
+          "wins": 2
         },
         "wonSameDistance": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameVenue": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameSurface": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "中山|flat|dirt|1800|右|maiden-new|2歳|open|馬齢",
-      "raceCount": 4,
-      "totalStarts": 49,
-      "totalWins": 4,
+      "raceCount": 5,
+      "totalStarts": 65,
+      "totalWins": 5,
       "features": {
         "bodyWeight500Plus": {
-          "starts": 8,
+          "starts": 11,
           "wins": 2
         },
         "lastStartWon": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "lastStartTop3": {
-          "starts": 3,
-          "wins": 1
+          "starts": 6,
+          "wins": 2
         },
         "wonSameDistance": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameVenue": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameSurface": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "中山|flat|dirt|1200|右|class-1|3歳以上|open|定量",
-      "raceCount": 4,
-      "totalStarts": 64,
-      "totalWins": 4,
+      "raceCount": 5,
+      "totalStarts": 80,
+      "totalWins": 5,
       "features": {
         "lastStartTop3": {
-          "starts": 8,
-          "wins": 1
+          "starts": 11,
+          "wins": 2
         },
         "bodyWeight500Plus": {
-          "starts": 14,
+          "starts": 17,
           "wins": 0
         },
         "lastStartWon": {
-          "starts": 2,
-          "wins": 1
+          "starts": 3,
+          "wins": 2
         },
         "wonSameDistance": {
-          "starts": 3,
-          "wins": 1
+          "starts": 4,
+          "wins": 2
         },
         "wonSameVenue": {
-          "starts": 3,
-          "wins": 1
+          "starts": 4,
+          "wins": 2
         },
         "wonSameSurface": {
-          "starts": 3,
-          "wins": 1
+          "starts": 4,
+          "wins": 2
         },
         "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "阪神|flat|dirt|1400|右|maiden|2歳|open|馬齢",
-      "raceCount": 5,
-      "totalStarts": 66,
-      "totalWins": 5,
+      "raceCount": 6,
+      "totalStarts": 82,
+      "totalWins": 6,
       "features": {
         "lastStartTop3": {
-          "starts": 13,
-          "wins": 3
+          "starts": 16,
+          "wins": 4
         },
         "bodyWeight500Plus": {
-          "starts": 16,
-          "wins": 1
+          "starts": 22,
+          "wins": 2
         },
         "lastStartWon": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameDistance": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameVenue": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameSurface": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameOrHigherClass": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         }
       }
     },
@@ -586078,74 +586078,74 @@
     {
       "month": "2026-12",
       "conditionKey": "阪神|flat|dirt|1800|右|maiden|2歳|open|馬齢",
-      "raceCount": 6,
-      "totalStarts": 64,
-      "totalWins": 6,
+      "raceCount": 7,
+      "totalStarts": 79,
+      "totalWins": 7,
       "features": {
         "lastStartTop3": {
-          "starts": 16,
-          "wins": 3
+          "starts": 19,
+          "wins": 4
         },
         "bodyWeight500Plus": {
-          "starts": 14,
-          "wins": 1
+          "starts": 21,
+          "wins": 2
         },
         "lastStartWon": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameDistance": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameVenue": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameSurface": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameOrHigherClass": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "阪神|flat|turf|1800|右 外|maiden|2歳|open|馬齢",
-      "raceCount": 3,
-      "totalStarts": 34,
-      "totalWins": 3,
+      "raceCount": 4,
+      "totalStarts": 52,
+      "totalWins": 4,
       "features": {
         "lastStartTop3": {
-          "starts": 10,
-          "wins": 3
+          "starts": 13,
+          "wins": 4
         },
         "bodyWeight500Plus": {
-          "starts": 7,
+          "starts": 12,
           "wins": 0
         },
         "lastStartWon": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameDistance": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameVenue": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameSurface": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         }
       }
     },
@@ -586222,37 +586222,37 @@
     {
       "month": "2026-12",
       "conditionKey": "阪神|flat|dirt|1800|右|class-1|3歳以上|open|定量",
-      "raceCount": 3,
-      "totalStarts": 32,
-      "totalWins": 3,
+      "raceCount": 4,
+      "totalStarts": 42,
+      "totalWins": 4,
       "features": {
         "bodyWeight500Plus": {
-          "starts": 11,
+          "starts": 16,
           "wins": 0
         },
         "lastStartTop3": {
-          "starts": 10,
-          "wins": 2
+          "starts": 13,
+          "wins": 3
         },
         "wonSameDistance": {
-          "starts": 4,
-          "wins": 1
+          "starts": 6,
+          "wins": 2
         },
         "wonSameVenue": {
-          "starts": 4,
-          "wins": 1
+          "starts": 6,
+          "wins": 2
         },
         "wonSameSurface": {
-          "starts": 4,
-          "wins": 1
+          "starts": 6,
+          "wins": 2
         },
         "lastStartWon": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         }
       }
     },
@@ -586366,37 +586366,37 @@
     {
       "month": "2026-12",
       "conditionKey": "中京|flat|turf|1400|左|class-1|3歳以上|open|定量",
-      "raceCount": 3,
-      "totalStarts": 54,
-      "totalWins": 3,
+      "raceCount": 4,
+      "totalStarts": 72,
+      "totalWins": 4,
       "features": {
         "wonSameVenue": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameSurface": {
+          "starts": 3,
+          "wins": 3
+        },
+        "lastStartTop3": {
+          "starts": 14,
+          "wins": 3
+        },
+        "bodyWeight500Plus": {
+          "starts": 6,
+          "wins": 2
+        },
+        "lastStartWon": {
           "starts": 2,
           "wins": 2
         },
-        "lastStartTop3": {
-          "starts": 11,
+        "wonSameDistance": {
+          "starts": 2,
           "wins": 2
         },
-        "bodyWeight500Plus": {
-          "starts": 4,
-          "wins": 1
-        },
-        "lastStartWon": {
-          "starts": 1,
-          "wins": 1
-        },
-        "wonSameDistance": {
-          "starts": 1,
-          "wins": 1
-        },
         "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         }
       }
     },
@@ -586806,37 +586806,37 @@
     {
       "month": "2026-12",
       "conditionKey": "中京|flat|dirt|1800|左|class-1|3歳以上|female-only|定量",
-      "raceCount": 4,
-      "totalStarts": 50,
-      "totalWins": 4,
+      "raceCount": 5,
+      "totalStarts": 66,
+      "totalWins": 5,
       "features": {
         "lastStartTop3": {
-          "starts": 9,
-          "wins": 1
+          "starts": 12,
+          "wins": 2
         },
         "bodyWeight500Plus": {
-          "starts": 6,
+          "starts": 7,
           "wins": 0
         },
         "lastStartWon": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameDistance": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameVenue": {
-          "starts": 1,
-          "wins": 1
-        },
-        "wonSameSurface": {
           "starts": 2,
           "wins": 2
         },
+        "wonSameSurface": {
+          "starts": 3,
+          "wins": 3
+        },
         "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         }
       }
     },
@@ -586950,37 +586950,37 @@
     {
       "month": "2026-12",
       "conditionKey": "中山|flat|turf|1800|右|maiden|2歳|open|馬齢",
-      "raceCount": 3,
-      "totalStarts": 43,
-      "totalWins": 3,
+      "raceCount": 4,
+      "totalStarts": 58,
+      "totalWins": 4,
       "features": {
         "bodyWeight500Plus": {
-          "starts": 7,
+          "starts": 8,
           "wins": 2
         },
         "lastStartTop3": {
-          "starts": 11,
-          "wins": 2
+          "starts": 14,
+          "wins": 3
         },
         "lastStartWon": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameDistance": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameVenue": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameSurface": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         }
       }
     },
@@ -587271,37 +587271,37 @@
     {
       "month": "2026-12",
       "conditionKey": "阪神|flat|dirt|1800|右|maiden-new|2歳|open|馬齢",
-      "raceCount": 5,
-      "totalStarts": 56,
-      "totalWins": 5,
+      "raceCount": 6,
+      "totalStarts": 68,
+      "totalWins": 6,
       "features": {
         "bodyWeight500Plus": {
-          "starts": 16,
-          "wins": 1
+          "starts": 20,
+          "wins": 2
         },
         "lastStartWon": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "lastStartTop3": {
-          "starts": 6,
-          "wins": 2
+          "starts": 9,
+          "wins": 3
         },
         "wonSameDistance": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameVenue": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameSurface": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         },
         "wonSameOrHigherClass": {
-          "starts": 2,
-          "wins": 2
+          "starts": 3,
+          "wins": 3
         }
       }
     },
@@ -587563,37 +587563,37 @@
     {
       "month": "2026-12",
       "conditionKey": "中山|flat|dirt|1200|右|class-2|3歳以上|open|定量",
-      "raceCount": 4,
-      "totalStarts": 64,
-      "totalWins": 4,
+      "raceCount": 5,
+      "totalStarts": 80,
+      "totalWins": 5,
       "features": {
         "lastStartTop3": {
-          "starts": 14,
-          "wins": 1
+          "starts": 17,
+          "wins": 2
         },
         "bodyWeight500Plus": {
-          "starts": 18,
-          "wins": 1
+          "starts": 20,
+          "wins": 2
         },
         "wonSameDistance": {
-          "starts": 12,
-          "wins": 1
+          "starts": 14,
+          "wins": 2
         },
         "wonSameVenue": {
-          "starts": 8,
-          "wins": 1
+          "starts": 9,
+          "wins": 2
         },
         "wonSameSurface": {
-          "starts": 14,
-          "wins": 1
+          "starts": 16,
+          "wins": 2
         },
         "lastStartWon": {
-          "starts": 5,
-          "wins": 1
+          "starts": 6,
+          "wins": 2
         },
         "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         }
       }
     },
@@ -589207,29 +589207,69 @@
     {
       "month": "2026-12",
       "conditionKey": "中京|flat|dirt|1400|左|maiden|2歳|open|馬齢",
-      "raceCount": 1,
-      "totalStarts": 16,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 32,
+      "totalWins": 2,
       "features": {
         "lastStartTop3": {
-          "starts": 4,
-          "wins": 0
+          "starts": 7,
+          "wins": 1
         },
         "bodyWeight500Plus": {
-          "starts": 3,
+          "starts": 6,
           "wins": 0
+        },
+        "lastStartWon": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameDistance": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameVenue": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameSurface": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "中京|flat|turf|1600|左|maiden|2歳|female-only|馬齢",
-      "raceCount": 1,
-      "totalStarts": 16,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 32,
+      "totalWins": 2,
       "features": {
         "lastStartTop3": {
-          "starts": 5,
+          "starts": 8,
+          "wins": 2
+        },
+        "lastStartWon": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameDistance": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameVenue": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameSurface": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
           "wins": 1
         }
       }
@@ -589237,12 +589277,32 @@
     {
       "month": "2026-12",
       "conditionKey": "阪神|flat|turf|1200|右|maiden|2歳|open|馬齢",
-      "raceCount": 1,
-      "totalStarts": 16,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 32,
+      "totalWins": 2,
       "features": {
         "lastStartTop3": {
-          "starts": 3,
+          "starts": 6,
+          "wins": 2
+        },
+        "lastStartWon": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameDistance": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameVenue": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameSurface": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
           "wins": 1
         }
       }
@@ -589250,25 +589310,16 @@
     {
       "month": "2026-12",
       "conditionKey": "中京|flat|dirt|1400|左|maiden-new|2歳|open|馬齢",
-      "raceCount": 1,
-      "totalStarts": 15,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 30,
+      "totalWins": 2,
       "features": {
         "bodyWeight500Plus": {
-          "starts": 1,
-          "wins": 0
-        }
-      }
-    },
-    {
-      "month": "2026-12",
-      "conditionKey": "中京|flat|turf|1200|左|open|2歳|open|handicap-special",
-      "raceCount": 1,
-      "totalStarts": 11,
-      "totalWins": 1,
-      "features": {
-        "lastStartWon": {
           "starts": 2,
+          "wins": 0
+        },
+        "lastStartWon": {
+          "starts": 1,
           "wins": 1
         },
         "lastStartTop3": {
@@ -589276,14 +589327,51 @@
           "wins": 1
         },
         "wonSameDistance": {
-          "starts": 2,
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameVenue": {
+          "starts": 1,
           "wins": 1
         },
         "wonSameSurface": {
-          "starts": 2,
+          "starts": 1,
           "wins": 1
         },
         "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "conditionKey": "中京|flat|turf|1200|左|open|2歳|open|handicap-special",
+      "raceCount": 2,
+      "totalStarts": 22,
+      "totalWins": 2,
+      "features": {
+        "lastStartWon": {
+          "starts": 3,
+          "wins": 2
+        },
+        "lastStartTop3": {
+          "starts": 6,
+          "wins": 2
+        },
+        "wonSameDistance": {
+          "starts": 4,
+          "wins": 2
+        },
+        "wonSameSurface": {
+          "starts": 4,
+          "wins": 2
+        },
+        "wonSameOrHigherClass": {
+          "starts": 2,
+          "wins": 2
+        },
+        "wonSameVenue": {
           "starts": 1,
           "wins": 1
         }
@@ -589292,106 +589380,179 @@
     {
       "month": "2026-12",
       "conditionKey": "中京|flat|dirt|1400|左|class-2|3歳以上|open|定量",
-      "raceCount": 1,
-      "totalStarts": 16,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 32,
+      "totalWins": 2,
       "features": {
         "lastStartTop3": {
-          "starts": 2,
-          "wins": 1
+          "starts": 5,
+          "wins": 2
         },
         "bodyWeight500Plus": {
-          "starts": 6,
+          "starts": 12,
           "wins": 0
         },
         "wonSameVenue": {
-          "starts": 1,
-          "wins": 0
+          "starts": 3,
+          "wins": 1
         },
         "wonSameSurface": {
-          "starts": 2,
-          "wins": 0
+          "starts": 5,
+          "wins": 1
+        },
+        "lastStartWon": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameDistance": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "中京|flat|dirt|1800|左|class-3|3歳以上|open|定量",
-      "raceCount": 1,
-      "totalStarts": 12,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 24,
+      "totalWins": 2,
       "features": {
         "bodyWeight500Plus": {
-          "starts": 7,
+          "starts": 14,
           "wins": 0
         },
         "wonSameDistance": {
-          "starts": 2,
-          "wins": 0
+          "starts": 5,
+          "wins": 1
         },
         "wonSameSurface": {
-          "starts": 2,
-          "wins": 0
+          "starts": 5,
+          "wins": 1
+        },
+        "lastStartWon": {
+          "starts": 1,
+          "wins": 1
+        },
+        "lastStartTop3": {
+          "starts": 3,
+          "wins": 1
+        },
+        "wonSameVenue": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "中山|flat|turf|1800|右|maiden-new|2歳|female-only|馬齢",
-      "raceCount": 1,
-      "totalStarts": 16,
-      "totalWins": 1,
-      "features": {}
+      "raceCount": 2,
+      "totalStarts": 32,
+      "totalWins": 2,
+      "features": {
+        "lastStartWon": {
+          "starts": 1,
+          "wins": 1
+        },
+        "lastStartTop3": {
+          "starts": 3,
+          "wins": 1
+        },
+        "wonSameDistance": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameVenue": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameSurface": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
+        }
+      }
     },
     {
       "month": "2026-12",
       "conditionKey": "中山|flat|turf|1600|右 外|class-1|2歳|open|馬齢",
-      "raceCount": 1,
-      "totalStarts": 8,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 16,
+      "totalWins": 2,
       "features": {
         "lastStartWon": {
-          "starts": 3,
-          "wins": 1
+          "starts": 4,
+          "wins": 2
         },
         "lastStartTop3": {
-          "starts": 4,
-          "wins": 1
+          "starts": 7,
+          "wins": 2
         },
         "wonSameDistance": {
-          "starts": 3,
-          "wins": 1
+          "starts": 6,
+          "wins": 2
         },
         "wonSameSurface": {
-          "starts": 2,
-          "wins": 1
+          "starts": 4,
+          "wins": 2
         },
         "bodyWeight500Plus": {
-          "starts": 4,
+          "starts": 8,
           "wins": 0
+        },
+        "wonSameVenue": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "中山|flat|dirt|2400|右|class-2|3歳以上|open|定量",
-      "raceCount": 1,
-      "totalStarts": 9,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 18,
+      "totalWins": 2,
       "features": {
         "lastStartWon": {
-          "starts": 1,
-          "wins": 1
+          "starts": 2,
+          "wins": 2
         },
         "lastStartTop3": {
+          "starts": 4,
+          "wins": 2
+        },
+        "bodyWeight500Plus": {
+          "starts": 8,
+          "wins": 2
+        },
+        "wonSameSurface": {
+          "starts": 2,
+          "wins": 2
+        },
+        "wonSameDistance": {
           "starts": 1,
           "wins": 1
         },
-        "bodyWeight500Plus": {
-          "starts": 4,
+        "wonSameVenue": {
+          "starts": 1,
           "wins": 1
         },
-        "wonSameSurface": {
+        "wonSameOrHigherClass": {
           "starts": 1,
           "wins": 1
         }
@@ -589400,170 +589561,255 @@
     {
       "month": "2026-12",
       "conditionKey": "中山|flat|turf|1600|右 外|graded|3歳以上|female-only|handicap-special",
-      "raceCount": 1,
-      "totalStarts": 16,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 32,
+      "totalWins": 2,
       "features": {
         "wonSameSurface": {
-          "starts": 2,
-          "wins": 0
+          "starts": 5,
+          "wins": 1
         },
         "bodyWeight500Plus": {
-          "starts": 1,
+          "starts": 2,
           "wins": 0
         },
         "wonSameVenue": {
-          "starts": 1,
-          "wins": 0
+          "starts": 3,
+          "wins": 1
         },
         "wonSameOrHigherClass": {
-          "starts": 1,
-          "wins": 0
+          "starts": 3,
+          "wins": 1
         },
         "lastStartTop3": {
-          "starts": 2,
-          "wins": 0
+          "starts": 5,
+          "wins": 1
+        },
+        "lastStartWon": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameDistance": {
+          "starts": 1,
+          "wins": 1
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "阪神|jump|jump|3110|→ダート|open|3歳以上|open|handicap-special",
-      "raceCount": 1,
-      "totalStarts": 13,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 26,
+      "totalWins": 2,
       "features": {
         "bodyWeight500Plus": {
-          "starts": 4,
-          "wins": 1
+          "starts": 8,
+          "wins": 2
         },
         "lastStartTop3": {
-          "starts": 8,
-          "wins": 0
+          "starts": 11,
+          "wins": 1
         },
         "lastStartWon": {
-          "starts": 6,
-          "wins": 0
+          "starts": 7,
+          "wins": 1
         },
         "wonSameVenue": {
-          "starts": 2,
-          "wins": 0
+          "starts": 5,
+          "wins": 1
         },
         "wonSameSurface": {
-          "starts": 8,
-          "wins": 0
+          "starts": 17,
+          "wins": 1
+        },
+        "wonSameDistance": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "阪神|flat|turf|1600|右 外|maiden-new|2歳|female-only|馬齢",
-      "raceCount": 1,
-      "totalStarts": 14,
-      "totalWins": 1,
-      "features": {}
+      "raceCount": 2,
+      "totalStarts": 28,
+      "totalWins": 2,
+      "features": {
+        "lastStartWon": {
+          "starts": 1,
+          "wins": 1
+        },
+        "lastStartTop3": {
+          "starts": 3,
+          "wins": 1
+        },
+        "wonSameDistance": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameVenue": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameSurface": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
+        }
+      }
     },
     {
       "month": "2026-12",
       "conditionKey": "阪神|flat|dirt|1800|右|open|2歳|open|handicap-special",
-      "raceCount": 1,
-      "totalStarts": 12,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 24,
+      "totalWins": 2,
       "features": {
         "lastStartTop3": {
-          "starts": 9,
-          "wins": 1
+          "starts": 12,
+          "wins": 2
         },
         "wonSameDistance": {
+          "starts": 16,
+          "wins": 2
+        },
+        "wonSameVenue": {
+          "starts": 6,
+          "wins": 2
+        },
+        "wonSameSurface": {
+          "starts": 22,
+          "wins": 2
+        },
+        "lastStartWon": {
           "starts": 8,
           "wins": 1
         },
-        "wonSameVenue": {
-          "starts": 3,
-          "wins": 1
-        },
-        "wonSameSurface": {
-          "starts": 11,
-          "wins": 1
-        },
-        "lastStartWon": {
-          "starts": 7,
-          "wins": 0
-        },
         "bodyWeight500Plus": {
-          "starts": 4,
+          "starts": 8,
           "wins": 0
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "阪神|flat|turf|2400|右 外|class-2|3歳以上|open|定量",
-      "raceCount": 1,
-      "totalStarts": 9,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 18,
+      "totalWins": 2,
       "features": {
         "lastStartTop3": {
+          "starts": 4,
+          "wins": 2
+        },
+        "bodyWeight500Plus": {
+          "starts": 2,
+          "wins": 0
+        },
+        "lastStartWon": {
           "starts": 1,
           "wins": 1
         },
-        "bodyWeight500Plus": {
+        "wonSameDistance": {
           "starts": 1,
-          "wins": 0
+          "wins": 1
+        },
+        "wonSameVenue": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameSurface": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "阪神|flat|turf|1200|右|open|3歳以上|open|handicap-special",
-      "raceCount": 1,
-      "totalStarts": 16,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 32,
+      "totalWins": 2,
       "features": {
         "bodyWeight500Plus": {
+          "starts": 10,
+          "wins": 2
+        },
+        "lastStartTop3": {
           "starts": 5,
           "wins": 1
         },
-        "lastStartTop3": {
-          "starts": 2,
-          "wins": 0
-        },
         "wonSameDistance": {
-          "starts": 1,
-          "wins": 0
+          "starts": 3,
+          "wins": 1
         },
         "wonSameSurface": {
+          "starts": 3,
+          "wins": 1
+        },
+        "lastStartWon": {
           "starts": 1,
-          "wins": 0
+          "wins": 1
+        },
+        "wonSameVenue": {
+          "starts": 1,
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
         }
       }
     },
     {
       "month": "2026-12",
       "conditionKey": "阪神|flat|turf|1200|右|class-2|3歳以上|open|定量",
-      "raceCount": 1,
-      "totalStarts": 16,
-      "totalWins": 1,
+      "raceCount": 2,
+      "totalStarts": 32,
+      "totalWins": 2,
       "features": {
         "lastStartTop3": {
-          "starts": 5,
-          "wins": 0
+          "starts": 8,
+          "wins": 1
         },
         "bodyWeight500Plus": {
-          "starts": 2,
+          "starts": 4,
           "wins": 0
         },
         "wonSameDistance": {
-          "starts": 2,
-          "wins": 0
+          "starts": 5,
+          "wins": 1
         },
         "wonSameSurface": {
-          "starts": 2,
-          "wins": 0
+          "starts": 5,
+          "wins": 1
         },
         "lastStartWon": {
+          "starts": 2,
+          "wins": 1
+        },
+        "wonSameVenue": {
           "starts": 1,
-          "wins": 0
+          "wins": 1
+        },
+        "wonSameOrHigherClass": {
+          "starts": 1,
+          "wins": 1
         }
       }
     }
@@ -631998,7 +632244,43 @@
     "71c548be00dac19b679f",
     "dd27fc5c8f4a5fc170ff",
     "52ea484f8fba128ed83c",
-    "65a422ca79078db34f03"
+    "65a422ca79078db34f03",
+    "75348220d011d63c79d4",
+    "23a31a1cd3bf54efe0cb",
+    "8fef5095f3751f39eac5",
+    "469dfa233b3c6801aa0c",
+    "b19e28b58dae2d052721",
+    "30f5d47aef2824739dee",
+    "59c4194b6dea38bf1289",
+    "d605d345190f8ca90a69",
+    "eed898373caf1025fffe",
+    "d70699152ec5f86c2626",
+    "c11a26fd4fb382ea8ec3",
+    "8552e0f1261d28a6132e",
+    "7d2ae2daa241a9da83fc",
+    "632651916af69d1200a7",
+    "5505cd14eb36df892758",
+    "74902b74994a5cd283b3",
+    "1b647589b1b01d57125a",
+    "f3e37b7df7a8afa7016d",
+    "dcb11a345bf3daf283b3",
+    "65e6f5483aa41566cb31",
+    "6341e3b9958e1431165a",
+    "c697ae23e4322955ce2c",
+    "68695e6d914e12cbfa18",
+    "c8bbac6969dfaeda4f93",
+    "953b3d74dbe23fd4c0ad",
+    "8f39222bfecfd9eaf711",
+    "f049a86995a55cf59020",
+    "af1b56adfd1f8cf6c567",
+    "01453bcdf1fceb7004af",
+    "7e559b420213e5dcfd82",
+    "f764d299581b1825a969",
+    "e73bcaf4f86b9c7bf3ae",
+    "570d2818576dd8e94b95",
+    "ea23ae525ea079ef98b9",
+    "b82afa33df5ea26ab3a8",
+    "4633d91d6fa267de131c"
   ],
   "horses": {
     "d6c7d782796686f168d7": {
